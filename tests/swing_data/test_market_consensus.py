@@ -151,3 +151,99 @@ def test_collect_refuses_previous_day_ranking(tmp_path):
         assert False, "must fail"
     except RuntimeError as exc:
         assert "当日の掲示板ランキング取得失敗" in str(exc)
+
+
+
+def test_uses_exact_session_archive_when_latest_is_newer(tmp_path):
+    import json
+    write_inputs(tmp_path)
+    archive = tmp_path / "bbs_ranking" / "daily" / "2026-09-14.csv"
+    archive.parent.mkdir(parents=True)
+    latest = tmp_path / "bbs_ranking_latest.csv"
+    archive.write_bytes(latest.read_bytes())
+    newer = pd.read_csv(latest)
+    newer["date"] = "2026-09-15"
+    newer.to_csv(latest, index=False)
+    (tmp_path / "bbs_ranking_status.json").write_text(
+        '{"status":"success","ranking_date":"2026-09-15"}', encoding="utf-8")
+    result = collect(tmp_path, now=datetime(2026, 9, 15, 12, tzinfo=JST),
+                     fetcher=lambda code: snapshot(), max_workers=1)
+    assert result["ranking_source"]["mode"] == "same_session_archive"
+    assert result["ranking_date"] == "2026-09-14"
+    assert result["ranking_source"]["row_count"] == 1
+    assert result["used_different_date"] is False
+    manifest = json.loads((tmp_path / "manifest.json").read_text())
+    assert manifest["market_consensus_quality"] == "PASS"
+
+
+def test_unavailable_ranking_is_nonfatal_cli_and_clears_stale_artifacts(tmp_path, monkeypatch):
+    import hashlib
+    import json
+    import sys
+    from zipfile import ZipFile
+    from swing_data.market_consensus import main
+    write_inputs(tmp_path)
+    manifest = tmp_path / "manifest.json"
+    manifest.write_text('{"expected_equity_date":"2026-09-14","quality":"PARTIAL","stock_quality":"PARTIAL","market_quality":"PASS"}')
+    (tmp_path / "bbs_ranking_status.json").write_text(
+        '{"status":"success","ranking_date":"2026-09-15"}')
+    (tmp_path / "market_consensus_latest.csv").write_text("stale")
+    (tmp_path / "sha256.json").write_text('{"market_consensus_latest.csv":"old"}')
+    with ZipFile(tmp_path / "chatgpt_120d.zip", "w") as z:
+        z.writestr("market_consensus_latest.csv", "stale")
+        z.writestr("equities_120d.csv", "untouched")
+    monkeypatch.setattr(sys, "argv", ["market_consensus", "--target", str(tmp_path)])
+    # The requested session is historical, so no network fetch is permitted.
+    import swing_data.bbs_ranking as bbs
+    def forbidden(*args, **kwargs):
+        raise AssertionError("historical ranking must not be fetched live")
+    monkeypatch.setattr(bbs, "collect", forbidden)
+    assert main() == 0
+    status = json.loads((tmp_path / "market_consensus_status.json").read_text())
+    assert status["status"] == "failed" and status["quality"] == "DEGRADED"
+    assert status["reason_code"] == "exact_session_ranking_unavailable"
+    updated = json.loads(manifest.read_text())
+    assert updated["market_consensus_quality"] == "DEGRADED"
+    assert updated["quality"] == "PARTIAL" and updated["market_quality"] == "PASS"
+    assert not (tmp_path / "market_consensus_latest.csv").exists()
+    hashes = json.loads((tmp_path / "sha256.json").read_text())
+    assert "market_consensus_latest.csv" not in hashes
+    assert hashes["manifest.json"] == hashlib.sha256(manifest.read_bytes()).hexdigest()
+    with ZipFile(tmp_path / "chatgpt_120d.zip") as z:
+        assert "market_consensus_latest.csv" not in z.namelist()
+        assert z.read("equities_120d.csv") == b"untouched"
+        assert z.read("manifest.json") == manifest.read_bytes()
+        assert z.read("sha256.json") == (tmp_path / "sha256.json").read_bytes()
+
+
+def test_corrupt_same_session_archive_is_rejected(tmp_path):
+    import json
+    import pytest
+    from swing_data.market_consensus import RankingUnavailable
+    write_inputs(tmp_path)
+    archive = tmp_path / "bbs_ranking" / "daily" / "2026-09-14.csv"
+    archive.parent.mkdir(parents=True)
+    frame = pd.read_csv(tmp_path / "bbs_ranking_latest.csv")
+    frame["rank"] = 2
+    frame.to_csv(archive, index=False)
+    (tmp_path / "bbs_ranking_status.json").write_text(
+        '{"status":"success","ranking_date":"2026-09-15"}')
+    with pytest.raises(RankingUnavailable):
+        collect(tmp_path, now=datetime(2026, 9, 15, 12, tzinfo=JST),
+                fetcher=lambda code: snapshot())
+    status = json.loads((tmp_path / "market_consensus_status.json").read_text())
+    assert any("ranks missing" in a["reason"] for a in status["ranking_attempts"])
+
+
+def test_same_day_missing_ranking_refreshes_once(tmp_path):
+    write_inputs(tmp_path)
+    latest = tmp_path / "bbs_ranking_latest.csv"
+    saved = latest.read_bytes()
+    latest.unlink()
+    calls = []
+    def refresh(target, *, now):
+        calls.append(now)
+        (target / "bbs_ranking_latest.csv").write_bytes(saved)
+    result = collect(tmp_path, now=datetime(2026, 9, 14, 17, tzinfo=JST),
+                     fetcher=lambda code: snapshot(), ranking_refresher=refresh)
+    assert len(calls) == 1 and result["ranking_source"]["mode"] == "latest"

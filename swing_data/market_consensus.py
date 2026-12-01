@@ -239,29 +239,144 @@ def unavailable_snapshot(code):
     }
 
 
-def collect(target, *, now=None, fetcher=yahoo_snapshot, max_workers=3):
+class RankingUnavailable(RuntimeError):
+    """The requested session's ranking cannot be verified."""
+
+
+def validated_ranking(path, expected_date, expected_count=None):
+    ranking = pd.read_csv(path, dtype={"stock_code": str, "date": str})
+    required = {"date", "rank", "stock_code", "stock_name", "market", "price",
+                "source_updated_at", "collected_at"}
+    if ranking.empty or not required.issubset(ranking.columns):
+        raise ValueError("ranking empty or invalid schema")
+    if not ranking["date"].eq(expected_date).all():
+        raise ValueError("ranking date mismatch")
+    ranks = pd.to_numeric(ranking["rank"], errors="raise")
+    if sorted(ranks.tolist()) != list(range(1, len(ranking) + 1)):
+        raise ValueError("ranking ranks missing or duplicated")
+    if expected_count is not None and len(ranking) != expected_count:
+        raise ValueError("ranking row count mismatch")
+    codes = ranking["stock_code"]
+    if not codes.str.fullmatch(r"[0-9A-Z]{4}").fillna(False).all() or codes.duplicated().any():
+        raise ValueError("invalid or duplicated ranking code")
+    prices = pd.to_numeric(ranking["price"], errors="raise")
+    if not prices.map(lambda x: math.isfinite(x) and x > 0).all():
+        raise ValueError("invalid ranking price")
+    for name in ("source_updated_at", "collected_at"):
+        if ranking[name].nunique(dropna=False) != 1:
+            raise ValueError("ranking timestamps are inconsistent")
+        stamp = datetime.fromisoformat(str(ranking[name].iloc[0]))
+        if stamp.tzinfo is None or stamp.astimezone(JST).date().isoformat() != expected_date:
+            raise ValueError("ranking timestamp date mismatch")
+    if datetime.fromisoformat(ranking["collected_at"].iloc[0]) < datetime.fromisoformat(ranking["source_updated_at"].iloc[0]):
+        raise ValueError("ranking collection precedes source update")
+    ranking["rank"] = ranks.astype(int)
+    return ranking.sort_values("rank")
+
+
+def select_ranking(target, expected_date, now, ranking_refresher=None):
+    from swing_data.bbs_ranking import SOURCE_URL
+    attempts = []
+
+    def candidates():
+        try:
+            status = read_json(target / "bbs_ranking_status.json")
+        except (OSError, ValueError) as exc:
+            status = {"status": "invalid", "error": str(exc)[:300]}
+        options = []
+        if status.get("status") == "success" and status.get("ranking_date") == expected_date:
+            options.append(("latest", target / "bbs_ranking_latest.csv", status.get("row_count")))
+        else:
+            attempts.append({"source": "latest", "reason": "status_or_date_mismatch",
+                             "status": status.get("status"), "ranking_date": status.get("ranking_date")})
+        options.append(("same_session_archive", target / "bbs_ranking" / "daily" / (expected_date + ".csv"), None))
+        for mode, path, count in options:
+            try:
+                ranking = validated_ranking(path, expected_date, count)
+                evidence = {
+                    "mode": mode, "path": str(path.relative_to(target)),
+                    "source_url": SOURCE_URL + "?market=all&term=daily",
+                    "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+                    "ranking_date": expected_date, "row_count": len(ranking),
+                    "source_updated_at": str(ranking["source_updated_at"].iloc[0]),
+                    "collected_at": str(ranking["collected_at"].iloc[0]),
+                }
+                return ranking.head(100), evidence, status
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                attempts.append({"source": mode, "path": str(path.relative_to(target)),
+                                 "reason": type(exc).__name__ + ": " + str(exc)[:300]})
+        return None, None, status
+
+    ranking, evidence, status = candidates()
+    if ranking is None and ranking_refresher is not None and expected_date == now.date().isoformat():
+        # The two daily workflows share a publication lock but have no ordering
+        # guarantee. If today's verified snapshot is absent, run its own collector.
+        try:
+            ranking_refresher(target, now=now)
+        except Exception as exc:
+            attempts.append({"source": "live_refresh", "reason": type(exc).__name__ + ": " + str(exc)[:300]})
+        ranking, evidence, status = candidates()
+    return ranking, evidence, status, attempts
+
+
+def sync_consensus_artifacts(target, result, quality):
+    """Keep optional quality, individual files, hashes and ZIP in agreement."""
+    manifest_path = target / "manifest.json"
+    manifest = read_json(manifest_path)
+    manifest["market_consensus_quality"] = quality
+    manifest["market_consensus_status_url"] = "market_consensus_status.json"
+    manifest["market_consensus_expected_date"] = result.get("expected_date")
+    atomic_json(manifest_path, manifest)
+    names = {"manifest.json", "market_consensus_latest.csv",
+             "market_consensus_history.csv", "market_consensus_status.json"}
+    hash_path = target / "sha256.json"
+    if hash_path.exists():
+        hashes = read_json(hash_path)
+        for name in names:
+            path = target / name
+            if path.exists():
+                hashes[name] = hashlib.sha256(path.read_bytes()).hexdigest()
+            else:
+                hashes.pop(name, None)
+        atomic_json(hash_path, hashes)
+    bundle = target / "chatgpt_120d.zip"
+    if bundle.exists():
+        names.add("sha256.json")
+        temp = target / "chatgpt_120d.consensus.tmp.zip"
+        with ZipFile(bundle) as old_zip, ZipFile(temp, "w", ZIP_DEFLATED) as new_zip:
+            for entry in old_zip.infolist():
+                if entry.filename not in names:
+                    new_zip.writestr(entry, old_zip.read(entry.filename))
+            for name in sorted(names):
+                if (target / name).exists():
+                    new_zip.write(target / name, name)
+        temp.replace(bundle)
+
+
+def collect(target, *, now=None, fetcher=yahoo_snapshot, max_workers=3, ranking_refresher=None):
     target = Path(target)
     now = (now or datetime.now(JST)).astimezone(JST)
     retrieved_at = now.isoformat()
     status_path = target / "market_consensus_status.json"
-    status = read_json(target / "bbs_ranking_status.json")
     manifest = read_json(target / "manifest.json")
-    # "Analysis day" is the completed equity session, not the wall-clock day.
-    # This matters for delayed/manual runs after midnight JST and still forbids
-    # substituting a ranking from a different market session.
-    expected_date = manifest.get("expected_equity_date") or now.date().isoformat()
-    if status.get("status") != "success" or status.get("ranking_date") != expected_date:
+    expected_date = manifest.get("expected_equity_date")
+    if not isinstance(expected_date, str) or datetime.strptime(expected_date, "%Y-%m-%d").date().isoformat() != expected_date:
+        raise ValueError("manifest expected_equity_date missing or invalid")
+    ranking, evidence, status, attempts = select_ranking(target, expected_date, now, ranking_refresher)
+    if ranking is None:
         result = {
-            "status": "failed", "reason": "当日の掲示板ランキング取得失敗",
-            "attempted_at": retrieved_at, "ranking_status": status,
+            "status": "failed", "quality": "DEGRADED",
+            "reason": "当日の掲示板ランキング取得失敗",
+            "reason_code": "exact_session_ranking_unavailable",
+            "expected_date": expected_date, "attempted_at": retrieved_at,
+            "ranking_status": status, "ranking_attempts": attempts,
+            "source_url": "https://finance.yahoo.co.jp/stocks/ranking/bbs?market=all&term=daily",
+            "used_different_date": False,
         }
         atomic_json(status_path, result)
         (target / "market_consensus_latest.csv").unlink(missing_ok=True)
-        raise RuntimeError(result["reason"])
-    ranking = pd.read_csv(target / "bbs_ranking_latest.csv", dtype={"stock_code": str})
-    ranking = ranking.sort_values("rank").head(100)
-    if ranking.empty or ranking["date"].astype(str).nunique() != 1 or str(ranking.iloc[0]["date"]) != expected_date:
-        raise RuntimeError("当日の掲示板ランキング取得失敗")
+        sync_consensus_artifacts(target, result, "DEGRADED")
+        raise RankingUnavailable(result["reason"])
     codes = ranking["stock_code"].tolist()
     started = time.monotonic()
     errors = {}
@@ -331,6 +446,10 @@ def collect(target, *, now=None, fetcher=yahoo_snapshot, max_workers=3):
     quality_counts = latest["data_quality"].value_counts().to_dict()
     result = {
         "status": "success", "ranking_date": expected_date, "target_count": len(latest),
+        "expected_date": expected_date, "ranking_source": evidence,
+        "ranking_attempts": attempts, "used_different_date": False,
+        "quality": ("DEGRADED" if len(errors) == len(latest) else
+                    "PASS" if quality_counts.get("complete", 0) == len(latest) else "PARTIAL"),
         "fetch_success_count": len(latest) - len(errors), "fetch_failure_count": len(errors),
         "classification_counts": counts, "quality_counts": quality_counts,
         "unclassifiable_count": counts.get("判定不能", 0),
@@ -346,27 +465,7 @@ def collect(target, *, now=None, fetcher=yahoo_snapshot, max_workers=3):
         "scenario_rule": "Analyst low/mean/high when valid; otherwise current close +/-2 ATR14 (or +/-10%) labelled non-consensus.",
     }
     atomic_json(status_path, result)
-    artifact_names = [
-        "market_consensus_latest.csv",
-        "market_consensus_history.csv",
-        "market_consensus_status.json",
-    ]
-    hash_path = target / "sha256.json"
-    if hash_path.exists():
-        hashes = read_json(hash_path)
-        for name in artifact_names:
-            hashes[name] = hashlib.sha256((target / name).read_bytes()).hexdigest()
-        atomic_json(hash_path, hashes)
-    bundle = target / "chatgpt_120d.zip"
-    if bundle.exists():
-        temp = target / "chatgpt_120d.consensus.tmp.zip"
-        with ZipFile(bundle) as old_zip, ZipFile(temp, "w", ZIP_DEFLATED) as new_zip:
-            for entry in old_zip.infolist():
-                if entry.filename not in artifact_names:
-                    new_zip.writestr(entry, old_zip.read(entry.filename))
-            for name in artifact_names:
-                new_zip.write(target / name, name)
-        temp.replace(bundle)
+    sync_consensus_artifacts(target, result, result["quality"])
     return result
 
 
@@ -375,7 +474,17 @@ def main():
     parser.add_argument("--target", type=Path, required=True)
     args = parser.parse_args()
     try:
-        print(json.dumps(collect(args.target), ensure_ascii=False, indent=2))
+        from swing_data.bbs_ranking import collect as refresh_ranking
+        result = collect(args.target, ranking_refresher=refresh_ranking)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        if result["quality"] != "PASS":
+            print("::warning::Market consensus quality is " + result["quality"])
+        return 0
+    except RankingUnavailable:
+        # The failure status and manifest/ZIP are already synchronized. Optional
+        # source unavailability must not turn a valid price publication red.
+        print(json.dumps(read_json(args.target / "market_consensus_status.json"), ensure_ascii=False))
+        print("::warning::Exact-session ranking unavailable; market consensus DEGRADED")
         return 0
     except Exception as exc:
         print(json.dumps({"status": "failed", "error": str(exc)}, ensure_ascii=False))

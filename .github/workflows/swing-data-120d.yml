@@ -146,9 +146,13 @@ jobs:
       - name: Mark failed supplemental execution
         if: steps.supplemental.outcome == 'failure'
         run: exit 1
-      - name: Mark failed market consensus execution
+      # Expected ranking unavailability is reported as DEGRADED by the collector
+      # (exit 0). Unexpected failures still signal an integrity/programming error.
+      - name: Mark unexpected market consensus execution failure
         if: steps.consensus.outcome == 'failure'
-        run: exit 1
+        run: |
+          echo "::error::Unexpected market consensus error; see collector logs."
+          exit 1
       - name: Mark failed collection
         if: always() && steps.collect.outcome == 'failure'
         run: |
