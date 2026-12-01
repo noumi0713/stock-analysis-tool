@@ -181,7 +181,7 @@ def normalize_market(raw, item, sessions):
     return frame[PRICE_COLUMNS+['field_mode','unit','source']], report
 
 
-def fetch_market(item, sessions, *, downloader=None, get=requests.get):
+def _fetch_market_primary(item, sessions, *, downloader=None, get=requests.get):
     from swing_data.collector import PRICE_COLUMNS, extract_ticker
     attempts = []
     for attempt in range(3):
@@ -220,3 +220,35 @@ def fetch_market(item, sessions, *, downloader=None, get=requests.get):
                     'expected_date':sessions[-1], 'latest_date':None, 'missing_sessions':len(sessions),
                     'error':str(exc)[:500], 'attempts':attempts}, pd.DataFrame()
         time.sleep(2 ** (attempt+1))
+
+
+def fetch_market(item, sessions, *, downloader=None, get=requests.get):
+    """Try the configured source first; only use a complete exact-index fallback.
+
+    Never synthesize candles, splice different source vintages, or relax the
+    existing date/OHLC validators. Preserve the primary failure in diagnostics.
+    """
+    frame, report, raw = _fetch_market_primary(
+        item, sessions, downloader=downloader, get=get)
+    if report['status'] == 'ready':
+        return frame, report, raw
+
+    fallback = None
+    if item['ticker'] == '^N225' and item['source'] == 'yfinance':
+        fallback = {**item, 'source': 'yahoo_jp',
+                    'provider_symbol': '998407.O',
+                    'identity_name': '日経平均株価'}
+    elif item['ticker'] == '^VIX' and item['source'] == 'cboe':
+        fallback = {**item, 'source': 'yfinance'}
+    if fallback is None:
+        return frame, report, raw
+
+    alternate_frame, alternate_report, alternate_raw = _fetch_market_primary(
+        fallback, sessions, downloader=downloader, get=get)
+    if alternate_report['status'] == 'ready':
+        alternate_report['configured_source'] = item['source']
+        alternate_report['primary_failure'] = report
+        return alternate_frame, alternate_report, alternate_raw
+
+    report['fallback_failure'] = alternate_report
+    return frame, report, raw
