@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "trading_date": "2026-12-03",
+  "cutoff_jst": "2026-12-03T08:15:00+09:00",
+  "started_at_jst": "2026-12-03T02:40:32.000544+09:00",
+  "prior_tse_session": "2026-12-02",
+  "series": {
+    "sp500": {
+      "value": 7404.2001953125,
+      "session_date": "2026-12-01",
+      "available_after_jst": "2026-12-02T07:15:00+09:00",
+      "provider": "Yahoo Finance via yfinance",
+      "symbol": "^GSPC",
+      "fetched_at_jst": "2026-12-03T02:40:32.580908+09:00"
+    },
+    "nasdaq": {
+      "value": 24800.05078125,
+      "session_date": "2026-12-01",
+      "available_after_jst": "2026-12-02T07:15:00+09:00",
+      "provider": "Yahoo Finance via yfinance",
+      "symbol": "^IXIC",
+      "fetched_at_jst": "2026-12-03T02:40:32.679762+09:00"
+    },
+    "semiconductor": {
+      "value": 9883.1904296875,
+      "session_date": "2026-12-01",
+      "available_after_jst": "2026-12-02T07:15:00+09:00",
+      "provider": "Yahoo Finance via yfinance",
+      "symbol": "^SOX",
+      "fetched_at_jst": "2026-12-03T02:40:32.771681+09:00"
+    },
+    "vix": {
+      "value": 19.260000228881836,
+      "session_date": "2026-12-01",
+      "available_after_jst": "2026-12-02T07:15:00+09:00",
+      "provider": "Yahoo Finance via yfinance",
+      "symbol": "^VIX",
+      "fetched_at_jst": "2026-12-03T02:40:32.865166+09:00"
+    },
+    "usd_jpy": {
+      "value": 160.83999633789062,
+      "observed_at_jst": "2026-12-03T02:35:00+09:00",
+      "provider": "Yahoo Finance via yfinance",
+      "symbol": "JPY=X",
+      "fetched_at_jst": "2026-12-03T02:40:32.966215+09:00"
+    }
+  },
+  "domestic": null,
+  "errors": {
+    "domestic": "5-minute DB quality report is absent or for the wrong session"
+  },
+  "warnings": {},
+  "completed_at_jst": "2026-12-03T02:40:32.966449+09:00",
+  "status": "INCOMPLETE"
+}
