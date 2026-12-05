@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "snapshot_date": "2026-11-28",
+  "snapshot_date": "2026-12-05",
   "providers": [
     "Yahoo Finance",
     "IFIS",
@@ -14,18 +14,18 @@
     "quick_missing_policy": "continue with Yahoo+IFIS when both are valid",
     "one_source_policy": "insufficient_sources; no composite price"
   },
-  "universe_count": 3686,
-  "yahoo_success_count": 3071,
+  "universe_count": 3689,
+  "yahoo_success_count": 3689,
   "ifis_covered_count": 0,
   "quick_covered_count": 0,
   "three_source_count": 0,
   "two_source_count": 0,
-  "insufficient_source_count": 3686,
+  "insufficient_source_count": 3689,
   "composite_quality_counts": {
-    "insufficient_sources": 3686
+    "insufficient_sources": 3689
   },
-  "previous_snapshot_date": "2026-11-21",
-  "retrieved_at": "2026-11-28T17:39:45.896721+09:00",
+  "previous_snapshot_date": "2026-11-28",
+  "retrieved_at": "2026-12-05T17:44:27.847524+09:00",
   "notes": [
     "IFIS/QUICK are licensed sources; missing credentials or coverage remain missing.",
     "QUICK target range is aggregated from current broker target-price rows, not invented from earnings consensus.",
