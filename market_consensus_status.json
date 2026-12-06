@@ -1,0 +1,435 @@
+{
+  "status": "success",
+  "ranking_date": "2026-12-04",
+  "target_count": 97,
+  "expected_date": "2026-12-04",
+  "ranking_source": {
+    "mode": "same_session_archive",
+    "path": "bbs_ranking/daily/2026-12-04.csv",
+    "source_url": "https://finance.yahoo.co.jp/stocks/ranking/bbs?market=all&term=daily",
+    "sha256": "50ad9a1fd393ba66c72e2839d9efd6a73c13a083eadf09f12ab720e648189dae",
+    "ranking_date": "2026-12-04",
+    "row_count": 97,
+    "source_updated_at": "2026-12-04T20:12:00+09:00",
+    "collected_at": "2026-12-04T20:23:32.543274+09:00"
+  },
+  "ranking_attempts": [
+    {
+      "source": "latest",
+      "reason": "status_or_date_mismatch",
+      "status": "success",
+      "ranking_date": "2026-12-06"
+    }
+  ],
+  "used_different_date": false,
+  "quality": "DEGRADED",
+  "fetch_success_count": 0,
+  "fetch_failure_count": 97,
+  "classification_counts": {
+    "判定不能": 97
+  },
+  "quality_counts": {
+    "invalid": 97
+  },
+  "unclassifiable_count": 97,
+  "failed_codes": [
+    {
+      "stock_code": "1357",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "1419",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "1540",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "1542",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "1570",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "186A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "2160",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "2334",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "247A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "278A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "285A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "290A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "2914",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3042",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3103",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3110",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3350",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "338A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3436",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3656",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3687",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3747",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3825",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3858",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3905",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3909",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "3911",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4062",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4180",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4222",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4260",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4395",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4493",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4498",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4565",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4568",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4570",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4575",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4582",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4583",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4586",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4588",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4592",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4598",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "464A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4661",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4755",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "485A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4883",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4888",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "4889",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5016",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5243",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5253",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5341",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5706",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5721",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5801",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5802",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5803",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "5838",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "593A",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6072",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6227",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6315",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6330",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6525",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6594",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6613",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6721",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6740",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6758",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6857",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6920",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6976",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6981",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "6993",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "7011",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "7012",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "7201",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "7203",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "7776",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "7974",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8035",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8136",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8267",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8303",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8306",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8316",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8411",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8729",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8766",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "8783",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "9432",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "9501",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "9983",
+      "error": "HTTPError: HTTP Error 401: "
+    },
+    {
+      "stock_code": "9984",
+      "error": "HTTPError: HTTP Error 401: "
+    }
+  ],
+  "retrieved_at": "2026-12-07T01:55:04.918735+09:00",
+  "elapsed_seconds": 5.85,
+  "classification_rule": {
+    "minimum_analysts": 3,
+    "bullish": "at least 2 of target upside >=10%, buy rating, EPS 30d change >=5%",
+    "bearish": "at least 2 of target upside <=-10%, sell rating, EPS 30d change <=-5%",
+    "base": "otherwise, only when required data pass",
+    "missing_or_suspicious": "判定不能"
+  },
+  "scenario_rule": "Analyst low/mean/high when valid; otherwise current close +/-2 ATR14 (or +/-10%) labelled non-consensus."
+}

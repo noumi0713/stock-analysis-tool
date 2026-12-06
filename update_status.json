@@ -1,0 +1,21 @@
+{
+  "state": "partial",
+  "run_id": "20261207T014819-23726444",
+  "started_at": "2026-12-07T01:48:19.520393+09:00",
+  "processed": 3689,
+  "total": 3689,
+  "expected_date": "2026-12-04",
+  "phase": "市場・テーマ集計",
+  "ready": 3268,
+  "heartbeat_at": "2026-12-07T01:54:22.644991+09:00",
+  "stock_status_counts": {
+    "ready": 3268,
+    "zero_volume": 392,
+    "insufficient_history": 28,
+    "invalid_rows": 1
+  },
+  "latest_close_missing_count": 1,
+  "completed_at": "2026-12-07T01:54:27.736830+09:00",
+  "quality": "PARTIAL",
+  "error": null
+}
