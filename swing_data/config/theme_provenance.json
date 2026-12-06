@@ -9,18 +9,51 @@
     },
     {
       "file": "theme_members.csv",
-      "repository": "noumi0713/stock-analysis-tool",
-      "commit": "739c98159df09e1c2bbefb5edc09714c2be2abec",
-      "path": "research/data/theme_members_124.csv",
-      "sha256": "7112fe90d2893d0dbe91499c66b9bca1d74b243318a19a6d6b0b561e04daea66"
+      "sha256": "b7d8afc6946f64b7462d69c2630d5c36448d19d71b664acb0495ed50192f5913",
+      "origin": {
+        "repository": "noumi0713/stock-analysis-tool",
+        "commit": "739c98159df09e1c2bbefb5edc09714c2be2abec",
+        "path": "research/data/theme_members_124.csv",
+        "sha256": "7112fe90d2893d0dbe91499c66b9bca1d74b243318a19a6d6b0b561e04daea66"
+      },
+      "refreshed_at": "2026-12-06",
+      "audit_path": "updates/2026-12-06/audit.json"
     },
     {
       "file": "theme_relevance.csv",
-      "repository": "noumi0713/stock-analysis-tool",
-      "commit": "94a882c2068323ffa4d0c7ef0aab6c11d9737cb9",
-      "path": "research/results/theme_relevance_batches/theme_relevance_full_final.csv",
-      "sha256": "cd888093db59eb29a0d1762153da21e1fbe42f0faa79280587ec8ac9f528a501"
+      "sha256": "4326515a1b821e388e45616d1742dc52e1c1379a20ebf6fa91b34b1f96b3ae77",
+      "origin": {
+        "repository": "noumi0713/stock-analysis-tool",
+        "commit": "94a882c2068323ffa4d0c7ef0aab6c11d9737cb9",
+        "path": "research/results/theme_relevance_batches/theme_relevance_full_final.csv",
+        "sha256": "cd888093db59eb29a0d1762153da21e1fbe42f0faa79280587ec8ac9f528a501"
+      },
+      "refreshed_at": "2026-12-06",
+      "audit_path": "updates/2026-12-06/audit.json"
     }
   ],
-  "note": "Existing classifications and relevance values are inherited, not newly verified. Relevance confidence and evidence are preserved. Current membership is not a historical point-in-time classification."
+  "note": "Current Kabutan memberships refreshed. Public business search top20 is a cross-check. Retained relevance scores preserved; new scores blank/pending_review. Current membership is not historical point-in-time classification.",
+  "refreshes": [
+    {
+      "date": "2026-12-06",
+      "before": {
+        "stocks": 3298,
+        "memberships": 10870,
+        "themes": 124,
+        "clusters": 13,
+        "etf_etn_memberships": 8
+      },
+      "after": {
+        "stocks": 3300,
+        "memberships": 11021,
+        "themes": 124,
+        "clusters": 13,
+        "etf_etn_memberships": 0
+      },
+      "added_memberships": 247,
+      "removed_memberships": 96,
+      "jpx_list_as_of": "20261130",
+      "audit_path": "updates/2026-12-06/audit.json"
+    }
+  ]
 }
