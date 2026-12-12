@@ -1,0 +1,617 @@
+{
+  "generated_at_jst": "2026-12-12T09:50:36.627687+09:00",
+  "expected_latest_session": "2026-12-11",
+  "lookback_sessions": 10,
+  "status": "FAIL",
+  "issues": [
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-02",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-03",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "7936.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-02",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-03",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "485A.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "464A.T",
+      "date": "2026-12-02",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "464A.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "464A.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "464A.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "464A.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "464A.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-11-30",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-07",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_bars",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-02",
+      "detail": "12 slots: 09:30,09:40,09:45,10:00,10:25,10:45,10:55,11:00,12:35,13:45,14:30,14:35"
+    },
+    {
+      "type": "missing_bars",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-03",
+      "detail": "15 slots: 09:05,09:10,09:15,09:30,09:45,10:30,10:55,11:05,12:35,12:50,13:15,13:25,13:45,14:00,14:40"
+    },
+    {
+      "type": "missing_bars",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-10",
+      "detail": "13 slots: 09:05,09:25,09:30,09:35,09:40,10:50,10:55,11:05,13:45,14:05,14:10,14:15,14:25"
+    },
+    {
+      "type": "missing_bars",
+      "severity": "FAIL",
+      "ticker": "5131.T",
+      "date": "2026-12-11",
+      "detail": "14 slots: 09:20,10:15,10:40,10:45,10:50,11:15,11:20,13:10,13:20,13:45,14:00,14:05,14:30,14:35"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6203.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6203.T",
+      "date": "2026-12-03",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6203.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6203.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6203.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6203.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "6203.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-02",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "6613.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "9984.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "9984.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "9984.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "9984.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "9984.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "9984.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5803.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5803.T",
+      "date": "2026-12-02",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5803.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5803.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5803.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "5803.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "5803.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-02",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-03",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "8306.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-01",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-02",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-03",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-04",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-08",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-09",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-10",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "missing_session",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-11",
+      "detail": "Expected trading date absent"
+    },
+    {
+      "type": "stale",
+      "severity": "FAIL",
+      "ticker": "1570.T",
+      "date": "2026-12-11",
+      "detail": "Latest completed session absent"
+    }
+  ],
+  "tickers": {
+    "7936.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-07",
+      "stored_days": 25
+    },
+    "485A.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-07",
+      "stored_days": 21
+    },
+    "464A.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-08",
+      "stored_days": 24
+    },
+    "5131.T": {
+      "first_date": "2026-08-25",
+      "last_date": "2026-12-11",
+      "stored_days": 16
+    },
+    "6203.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-09",
+      "stored_days": 35
+    },
+    "6613.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-07",
+      "stored_days": 21
+    },
+    "9984.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-07",
+      "stored_days": 25
+    },
+    "5803.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-07",
+      "stored_days": 20
+    },
+    "8306.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-07",
+      "stored_days": 21
+    },
+    "1570.T": {
+      "first_date": "2026-08-03",
+      "last_date": "2026-12-07",
+      "stored_days": 21
+    }
+  },
+  "issue_counts": {
+    "FAIL": 79,
+    "WARN": 0
+  }
+}
