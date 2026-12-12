@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "rule_version": "daily-bollinger-minus2-v1",
+  "generated_at": "2026-12-11T20:55:01.121532+09:00",
+  "expected_date": "2026-12-11",
+  "source_date": "2026-12-11",
+  "source_run_id": "20261211T204637-0f85d9a5",
+  "status": "partial",
+  "target_count": 3689,
+  "evaluated_count": 3262,
+  "excluded_count": 427,
+  "acquired_count": 3264,
+  "acquisition_failed_count": 425,
+  "matched_count": 173,
+  "collection_completed_at": "2026-12-11T20:54:16.425574+09:00",
+  "collection_started_at": "2026-12-11T20:46:37.620567+09:00",
+  "attempt_run_id": "20261211T204637-0f85d9a5",
+  "last_good_date": "2026-12-10",
+  "attempt_stock_status_counts": {
+    "ready": 3264,
+    "zero_volume": 368,
+    "invalid_rows": 30,
+    "insufficient_history": 27
+  },
+  "rules": {
+    "period": 20,
+    "sigma_multiplier": 2,
+    "std_ddof": 0,
+    "formula": "SMA20(adj_close) - 2 * population_std20(adj_close)",
+    "match": "adj_low <= today's final lower band (including equality)",
+    "close_below_band": "adj_close <= today's final lower band",
+    "new_touch": "today matches and previous completed session did not match its own final band",
+    "price_units": "MA and lower band converted to latest close units by close/adj_close",
+    "timing": "引け後の日足判定。当日の終値を含む確定バンドと当日安値の比較。場中の動的バンドへの到達時刻は判定しない。",
+    "scope": "東証プライム・スタンダード・グロース内国普通株式。ETF・ETN・REITを除外。掲示板順位・テーマ・RSIの追加絞り込みなし。",
+    "note": "条件到達の監視一覧。買い推奨や反発確率ではありません。"
+  },
+  "scope": "tse_domestic_common",
+  "source_stock_status_counts": {
+    "ready": 3264,
+    "zero_volume": 368,
+    "invalid_rows": 30,
+    "insufficient_history": 27
+  },
+  "excluded_reasons": {
+    "invalid_ohlc": 2,
+    "not_in_eligible_120d_bundle": 425
+  },
+  "result": "partial",
+  "ma20_rebound_counts": {
+    "approaching": 30,
+    "crossed": 5
+  },
+  "completed_at": "2026-12-11T20:55:24.191850+09:00"
+}

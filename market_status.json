@@ -1,0 +1,546 @@
+{
+  "items": [
+    {
+      "ticker": "^N225",
+      "name": "日経平均",
+      "calendar": "XTKS",
+      "kind": "index",
+      "required": true,
+      "source": "yahoo_jp",
+      "field_mode": "ohlc",
+      "unit": "index_points",
+      "provider_symbol": "998407.O",
+      "identity_name": "日経平均株価",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-17",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "url": "https://finance.yahoo.co.jp/quote/998407.O/history?page=1",
+          "sha256": "3b7d1fec1e2308c1586ed6a661af80b93ba3a052d3626466c5f54f233312d9d4",
+          "bytes": 188500
+        },
+        {
+          "url": "https://finance.yahoo.co.jp/quote/998407.O/history?page=2",
+          "sha256": "ec576ead0a014ffe33d1babbdabbc5be74f3e8a0b0bafb000b2c89e8bd1d0fd5",
+          "bytes": 188023
+        },
+        {
+          "url": "https://finance.yahoo.co.jp/quote/998407.O/history?page=3",
+          "sha256": "c33e419f72e126fa63378a7b5fea716fe40cb2ceda57db30c41ca6ece7b189bb",
+          "bytes": 188031
+        },
+        {
+          "url": "https://finance.yahoo.co.jp/quote/998407.O/history?page=4",
+          "sha256": "db9aae9111afe7e959d6ffe0fb9e020dc15b253d383e5cdb24f71926364659ad",
+          "bytes": 188056
+        },
+        {
+          "url": "https://finance.yahoo.co.jp/quote/998407.O/history?page=5",
+          "sha256": "6053408b477d9b53539eb0557666bad04eeead9678e1d55e1ffc962f571bfd9a",
+          "bytes": 188062
+        },
+        {
+          "url": "https://finance.yahoo.co.jp/quote/998407.O/history?page=6",
+          "sha256": "874b5bc2db40709a93e084dc9362d94bd9b150543a1501aea6a7d58b21d0154f",
+          "bytes": 188566
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "configured_source": "yfinance",
+      "primary_failure": {
+        "ticker": "^N225",
+        "name": "日経平均",
+        "calendar": "XTKS",
+        "kind": "index",
+        "required": true,
+        "source": "yfinance",
+        "field_mode": "ohlc",
+        "unit": "index_points",
+        "expected_date": "2026-12-11",
+        "window_start": "2026-06-17",
+        "rows": 119,
+        "latest_date": "2026-12-10",
+        "missing_sessions": 1,
+        "invalid_rows": 1,
+        "rejections": [
+          {
+            "date": "2026-12-11",
+            "open": 58816.421875,
+            "high": 58869.91015625,
+            "low": 57559.828125,
+            "close": null,
+            "reasons": [
+              "close_not_finite",
+              "invalid_ohlc"
+            ]
+          }
+        ],
+        "missing_dates": [
+          "2026-12-11"
+        ],
+        "status": "invalid_rows",
+        "source_evidence": [
+          {
+            "provider": "Yahoo Finance via yfinance",
+            "symbol": "^N225"
+          }
+        ],
+        "attempts": [
+          {
+            "attempt": 1,
+            "status": "invalid_rows",
+            "rows": 119
+          },
+          {
+            "attempt": 2,
+            "status": "invalid_rows",
+            "rows": 119
+          },
+          {
+            "attempt": 3,
+            "status": "invalid_rows",
+            "rows": 119
+          }
+        ]
+      },
+      "raw_file": "market__N225.raw.csv",
+      "raw_sha256": "66bd98450394fd51fd0a148889d3ab83f65a32ed4d1f7ebbfe71ff93f6edd0f0"
+    },
+    {
+      "ticker": "^TOPX",
+      "name": "TOPIX",
+      "calendar": "XTKS",
+      "kind": "index",
+      "required": true,
+      "source": "tradingview_public",
+      "field_mode": "ohlc",
+      "unit": "index_points",
+      "provider_symbol": "TSE:TOPIX",
+      "identity_name": "TOPIX",
+      "note": "TradingView公開チャートの遅延TOPIX現物指数OHLC。正規シンボル・指数種別・取引所・時間帯を検証し、終了済み東証営業日だけを使用。ETF・先物ではない。",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-17",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "url": "wss://data.tradingview.com/socket.io/websocket?from=symbols%2FTSE-TOPIX%2F",
+          "sha256": "71184420e00042bcd97af284dd61e4c1600de160148f896ddb5d5f39b91134cc",
+          "bytes": 20218,
+          "page_url": "https://www.tradingview.com/symbols/TSE-TOPIX/",
+          "symbol": "TSE:TOPIX",
+          "description": "TOPIX Index",
+          "timezone": "Asia/Tokyo",
+          "delay_seconds": 1200,
+          "authentication": "none"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market__TOPX.raw.csv",
+      "raw_sha256": "2baa998f1fa9fdce06d98c69e69dd157a172d3133700f2330004f2c880d2bc7f"
+    },
+    {
+      "ticker": "^TSEMOTHERS",
+      "name": "東証グロース市場250",
+      "calendar": "XTKS",
+      "kind": "index",
+      "required": true,
+      "source": "tradingview_public",
+      "provider_symbol": "TSE:MOS",
+      "note": "TradingView公開チャートの20分遅延指数OHLC。指数名・取引所・時間帯を検証。終了済み東証営業日だけを使用。ETF・先物ではない。",
+      "field_mode": "ohlc",
+      "unit": "index_points",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-17",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "url": "wss://data.tradingview.com/socket.io/websocket?from=symbols%2FTSE-MOS%2F",
+          "sha256": "32c3836f14ea2611e8561b43f90896390b03e60f04f3dd136a865c0a9a8cbbff",
+          "bytes": 19616,
+          "page_url": "https://www.tradingview.com/symbols/TSE-MOS/",
+          "symbol": "TSE:MOS",
+          "description": "TSE Growth Market 250 Index",
+          "timezone": "Asia/Tokyo",
+          "delay_seconds": 1200,
+          "authentication": "none"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market__TSEMOTHERS.raw.csv",
+      "raw_sha256": "78682dade96a06ce3172f730b9a63632196d2ee0c9637ad355211447fb29d2b5"
+    },
+    {
+      "ticker": "JPY=X",
+      "name": "ドル円（Yahoo日次終値）",
+      "calendar": "FX",
+      "kind": "fx",
+      "required": true,
+      "source": "yfinance",
+      "field_mode": "close_only",
+      "unit": "JPY_per_USD",
+      "note": "提供元の日付を使用し進行中の当日を除外。始値・高値・安値は未使用。OHLC不整合は別記録。",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-29",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "ohlc_status": "not_used",
+      "source_ohlc_invalid_rows": 7,
+      "source_ohlc_issues": [
+        {
+          "date": "2026-07-06",
+          "open": 161.48699951171875,
+          "high": 162.4239959716797,
+          "low": 161.46499633789062,
+          "close": 161.45199584960938
+        },
+        {
+          "date": "2026-07-13",
+          "open": 161.88600158691406,
+          "high": 162.39300537109375,
+          "low": 161.88600158691406,
+          "close": 161.8780059814453
+        },
+        {
+          "date": "2026-08-19",
+          "open": 159.5290069580078,
+          "high": 159.5290069580078,
+          "low": 158.052001953125,
+          "close": 159.5500030517578
+        },
+        {
+          "date": "2026-08-31",
+          "open": 160.0989990234375,
+          "high": 160.0989990234375,
+          "low": 159.4770050048828,
+          "close": 160.1219940185547
+        },
+        {
+          "date": "2026-09-15",
+          "open": 154.4219970703125,
+          "high": 155.22300720214844,
+          "low": 154.41400146484375,
+          "close": 154.38499450683594
+        },
+        {
+          "date": "2026-10-13",
+          "open": 158.50900268554688,
+          "high": 158.51400756835938,
+          "low": 157.84100341796875,
+          "close": 158.52000427246094
+        },
+        {
+          "date": "2026-12-09",
+          "open": 160.77999877929688,
+          "high": 161.31300354003906,
+          "low": 160.75100708007812,
+          "close": 160.73399353027344
+        }
+      ],
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "provider": "Yahoo Finance via yfinance",
+          "symbol": "JPY=X"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market_JPY_X.raw.csv",
+      "raw_sha256": "0fa0a1514db93b95ab85867a5e916a394d16c4688ee857b0b1721b0d330039a8"
+    },
+    {
+      "ticker": "^TNX",
+      "name": "米国10年国債利回り（Yahoo表示値・%）",
+      "calendar": "XNYS",
+      "kind": "yield",
+      "required": true,
+      "source": "yfinance",
+      "field_mode": "ohlc",
+      "unit": "percent",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-24",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "provider": "Yahoo Finance via yfinance",
+          "symbol": "^TNX"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market__TNX.raw.csv",
+      "raw_sha256": "d6e65e6307d68e16cc609f93bd10c3f5f0472f3ace95701de8eba7ae79a1f70d"
+    },
+    {
+      "ticker": "JP10Y",
+      "name": "日本10年国債利回り",
+      "calendar": "XTKS",
+      "kind": "yield",
+      "required": true,
+      "note": "財務省・10年コンスタントマチュリティー金利（%）。翌営業日9:30頃公表。新発10年債の取引値とは区別。",
+      "source": "mof",
+      "field_mode": "close_only",
+      "unit": "percent",
+      "expected_date": "2026-12-10",
+      "window_start": "2026-06-16",
+      "rows": 120,
+      "latest_date": "2026-12-10",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "ohlc_status": "not_provided",
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/data/jgbcm_all.csv",
+          "sha256": "d327abd86fe879f48775a7be025c1dc76e66c4968380e734932f6a2b59079ee4",
+          "bytes": 1182163
+        },
+        {
+          "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+          "sha256": "2282157a293532ed26a6b5eb96d14324e166ee794bf861b5bb1b9dd96ff9856d",
+          "bytes": 1053
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market_JP10Y.raw.csv",
+      "raw_sha256": "953bca11a681587f3d5f7466fa953c2018d8ab6046f07ce275b11d1f08959fdd"
+    },
+    {
+      "ticker": "^GSPC",
+      "name": "S&P500",
+      "calendar": "XNYS",
+      "kind": "index",
+      "required": false,
+      "source": "yfinance",
+      "field_mode": "ohlc",
+      "unit": "index_points",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-24",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "provider": "Yahoo Finance via yfinance",
+          "symbol": "^GSPC"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market__GSPC.raw.csv",
+      "raw_sha256": "5ec4a7dd578c6a37b2fe451e5f9b2244e493cc4266f9dbcebc1e19fac0cfd3aa"
+    },
+    {
+      "ticker": "^IXIC",
+      "name": "NASDAQ総合",
+      "calendar": "XNYS",
+      "kind": "index",
+      "required": false,
+      "source": "yfinance",
+      "field_mode": "ohlc",
+      "unit": "index_points",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-24",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "provider": "Yahoo Finance via yfinance",
+          "symbol": "^IXIC"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market__IXIC.raw.csv",
+      "raw_sha256": "a9872a7e7c6c76ae034a8d952ae88bf5629c70f8f1012a871943c068c4349f9b"
+    },
+    {
+      "ticker": "^SOX",
+      "name": "SOX",
+      "calendar": "XNYS",
+      "kind": "index",
+      "required": false,
+      "source": "yfinance",
+      "field_mode": "ohlc",
+      "unit": "index_points",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-24",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "provider": "Yahoo Finance via yfinance",
+          "symbol": "^SOX"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "raw_file": "market__SOX.raw.csv",
+      "raw_sha256": "5dbb440e8e97e858d8ea3e13d2e72c51d4de70fbea057903c6cc0824223ceba4"
+    },
+    {
+      "ticker": "^VIX",
+      "name": "VIX",
+      "calendar": "XNYS",
+      "kind": "index",
+      "required": false,
+      "source": "yfinance",
+      "field_mode": "ohlc",
+      "unit": "index_points",
+      "expected_date": "2026-12-11",
+      "window_start": "2026-06-24",
+      "rows": 120,
+      "latest_date": "2026-12-11",
+      "missing_sessions": 0,
+      "invalid_rows": 0,
+      "rejections": [],
+      "missing_dates": [],
+      "status": "ready",
+      "source_evidence": [
+        {
+          "provider": "Yahoo Finance via yfinance",
+          "symbol": "^VIX"
+        }
+      ],
+      "attempts": [
+        {
+          "attempt": 1,
+          "status": "ready",
+          "rows": 120
+        }
+      ],
+      "configured_source": "cboe",
+      "primary_failure": {
+        "ticker": "^VIX",
+        "name": "VIX",
+        "calendar": "XNYS",
+        "kind": "index",
+        "required": false,
+        "source": "cboe",
+        "field_mode": "ohlc",
+        "unit": "index_points",
+        "expected_date": "2026-12-11",
+        "window_start": "2026-06-24",
+        "rows": 119,
+        "latest_date": "2026-12-10",
+        "missing_sessions": 1,
+        "invalid_rows": 0,
+        "rejections": [],
+        "missing_dates": [
+          "2026-12-11"
+        ],
+        "status": "stale",
+        "source_evidence": [
+          {
+            "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+            "sha256": "4977772f0f4cda6253a1416e141db2cf679bb1c95faab7380b433a28cb0eba9b",
+            "bytes": 475828
+          }
+        ],
+        "attempts": [
+          {
+            "attempt": 1,
+            "status": "stale",
+            "rows": 119
+          }
+        ]
+      },
+      "raw_file": "market__VIX.raw.csv",
+      "raw_sha256": "022963acafdb4ba374cb50bcf40faf9d537d550ee29c8ec47297efd2e7a945b6"
+    }
+  ]
+}
