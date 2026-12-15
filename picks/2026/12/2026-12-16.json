@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "trade_date": "2026-12-16",
+  "generated_at_jst": "2026-12-16T01:06:42.080238+09:00",
+  "snapshot_sha256": "2a23fbd483e27ab08ec086edf9b86e06fd86a52268067a84ebcb5ba6c45e33ef",
+  "method": "fixed-pair train/validation baseline v1",
+  "capital_jpy": 2000000,
+  "round_trip_cost_pct": 0.2,
+  "recommendations": [],
+  "diagnostics": {},
+  "status": "NO_TRADE",
+  "reason": "Morning input snapshot is incomplete"
+}
