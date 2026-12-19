@@ -1,0 +1,5488 @@
+{
+  "status": "success",
+  "ranking_date": "2026-12-18",
+  "price_date": "2026-12-18",
+  "population_type": "trading_value_top_100_plus_pattern_candidates",
+  "population_limit": null,
+  "base_population_limit": 100,
+  "ranking_metric": "latest_close_times_volume_descending",
+  "sort_instruction": "recent_pricesの最終adj_close / 6本前adj_close - 1 を画面で計算し降順",
+  "reference_template": {
+    "code": "285A",
+    "name": "キオクシア",
+    "as_of": "2026-10-02",
+    "calendar_days": 120,
+    "start": "2026-06-04",
+    "source": "Published adjusted daily OHLCV snapshot 20261002T183336-adb42ddd",
+    "dates": [
+      "2026-06-04",
+      "2026-06-05",
+      "2026-06-08",
+      "2026-06-09",
+      "2026-06-10",
+      "2026-06-11",
+      "2026-06-12",
+      "2026-06-15",
+      "2026-06-16",
+      "2026-06-17",
+      "2026-06-18",
+      "2026-06-19",
+      "2026-06-22",
+      "2026-06-23",
+      "2026-06-24",
+      "2026-06-25",
+      "2026-06-26",
+      "2026-06-29",
+      "2026-06-30",
+      "2026-07-01",
+      "2026-07-02",
+      "2026-07-03",
+      "2026-07-06",
+      "2026-07-07",
+      "2026-07-08",
+      "2026-07-09",
+      "2026-07-10",
+      "2026-07-13",
+      "2026-07-14",
+      "2026-07-15",
+      "2026-07-16",
+      "2026-07-17",
+      "2026-07-21",
+      "2026-07-22",
+      "2026-07-23",
+      "2026-07-24",
+      "2026-07-27",
+      "2026-07-28",
+      "2026-07-29",
+      "2026-07-30",
+      "2026-07-31",
+      "2026-08-03",
+      "2026-08-04",
+      "2026-08-05",
+      "2026-08-06",
+      "2026-08-07",
+      "2026-08-10",
+      "2026-08-12",
+      "2026-08-13",
+      "2026-08-14",
+      "2026-08-17",
+      "2026-08-18",
+      "2026-08-19",
+      "2026-08-20",
+      "2026-08-21",
+      "2026-08-24",
+      "2026-08-25",
+      "2026-08-26",
+      "2026-08-27",
+      "2026-08-28",
+      "2026-08-31",
+      "2026-09-01",
+      "2026-09-02",
+      "2026-09-03",
+      "2026-09-04",
+      "2026-09-07",
+      "2026-09-08",
+      "2026-09-09",
+      "2026-09-10",
+      "2026-09-11",
+      "2026-09-14",
+      "2026-09-15",
+      "2026-09-16",
+      "2026-09-17",
+      "2026-09-18",
+      "2026-09-24",
+      "2026-09-25",
+      "2026-09-28",
+      "2026-09-29",
+      "2026-09-30",
+      "2026-10-01",
+      "2026-10-02"
+    ],
+    "adj_close": [
+      25640.0,
+      26046.666015625,
+      23960.0,
+      25483.333984375,
+      23500.0,
+      25146.666015625,
+      27066.666015625,
+      30303.333984375,
+      31573.333984375,
+      32000.0,
+      32300.0,
+      36200.0,
+      36233.33203125,
+      30763.333984375,
+      30833.333984375,
+      34616.66796875,
+      30726.666015625,
+      29483.333984375,
+      29893.333984375,
+      29376.666015625,
+      25420.0,
+      27766.666015625,
+      27196.666015625,
+      24133.333984375,
+      23956.666015625,
+      25953.333984375,
+      25666.666015625,
+      22366.666015625,
+      23033.333984375,
+      24366.666015625,
+      20703.333984375,
+      17370.0,
+      20353.333984375,
+      21423.333984375,
+      20626.666015625,
+      18670.0,
+      18183.333984375,
+      14850.0,
+      12793.3330078125,
+      13166.6669921875,
+      15500.0,
+      16386.666015625,
+      17363.333984375,
+      18100.0,
+      16246.6669921875,
+      15910.0,
+      16003.3330078125,
+      16623.333984375,
+      17266.666015625,
+      17913.333984375,
+      20613.333984375,
+      19050.0,
+      16650.0,
+      17650.0,
+      18106.666015625,
+      16976.666015625,
+      17086.666015625,
+      16666.666015625,
+      17500.0,
+      15966.6669921875,
+      16663.333984375,
+      17000.0,
+      17000.0,
+      17223.333984375,
+      18153.333984375,
+      19843.333984375,
+      19136.666015625,
+      19000.0,
+      19363.333984375,
+      18010.0,
+      16863.333984375,
+      17250.0,
+      16926.666015625,
+      16626.666015625,
+      18190.0,
+      18193.333984375,
+      18593.333984375,
+      17780.0,
+      17880.0,
+      18095.0,
+      19100.0,
+      19300.0
+    ]
+  },
+  "items": [
+    {
+      "stock_code": "285A",
+      "stock_name": "キオクシアホールディングス",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 9623.0,
+      "ranking_trading_value": 1588208789000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 8750.0,
+          "close": 8750.0,
+          "volume": 112489100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 8820.0,
+          "close": 8820.0,
+          "volume": 113105800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 8702.0,
+          "close": 8702.0,
+          "volume": 131959800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 8752.0,
+          "close": 8752.0,
+          "volume": 157784800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 9690.0,
+          "close": 9690.0,
+          "volume": 175465700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 9623.0,
+          "close": 9623.0,
+          "volume": 165043000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/285A.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 1
+    },
+    {
+      "stock_code": "6857",
+      "stock_name": "アドバンテスト",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 29285.0,
+      "ranking_trading_value": 756434478500.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 25500.0,
+          "close": 25500.0,
+          "volume": 18962800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 26585.0,
+          "close": 26585.0,
+          "volume": 16461300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 25725.0,
+          "close": 25725.0,
+          "volume": 15018000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 25780.0,
+          "close": 25780.0,
+          "volume": 18682500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 27905.0,
+          "close": 27905.0,
+          "volume": 18749000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 29285.0,
+          "close": 29285.0,
+          "volume": 25830100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6857.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 2
+    },
+    {
+      "stock_code": "9984",
+      "stock_name": "ソフトバンクグループ",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 4229.0,
+      "ranking_trading_value": 468303389800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3318.0,
+          "close": 3318.0,
+          "volume": 71468400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3512.0,
+          "close": 3512.0,
+          "volume": 81960400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3512.0,
+          "close": 3512.0,
+          "volume": 83466900.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3766.0,
+          "close": 3766.0,
+          "volume": 133857200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4189.0,
+          "close": 4189.0,
+          "volume": 117802400.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4229.0,
+          "close": 4229.0,
+          "volume": 110736200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9984.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 3
+    },
+    {
+      "stock_code": "6920",
+      "stock_name": "レーザーテック",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 38260.0,
+      "ranking_trading_value": 263335928000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 36360.0,
+          "close": 36360.0,
+          "volume": 6637900.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 38720.0,
+          "close": 38720.0,
+          "volume": 7222300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 37490.0,
+          "close": 37490.0,
+          "volume": 5890700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 36720.0,
+          "close": 36720.0,
+          "volume": 6838400.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 37420.0,
+          "close": 37420.0,
+          "volume": 6962100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 38260.0,
+          "close": 38260.0,
+          "volume": 6882800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6920.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 4
+    },
+    {
+      "stock_code": "8035",
+      "stock_name": "東京エレクトロン",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 8606.0,
+      "ranking_trading_value": 205136919000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7692.0,
+          "close": 7692.0,
+          "volume": 25075600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7821.0,
+          "close": 7821.0,
+          "volume": 17392200.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7821.0,
+          "close": 7821.0,
+          "volume": 14114400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 8116.0,
+          "close": 8116.0,
+          "volume": 21114300.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 8593.0,
+          "close": 8593.0,
+          "volume": 17941600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 8606.0,
+          "close": 8606.0,
+          "volume": 23836500.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8035.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 5
+    },
+    {
+      "stock_code": "4062",
+      "stock_name": "イビデン",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 6027.0,
+      "ranking_trading_value": 191045654100.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5379.0,
+          "close": 5379.0,
+          "volume": 28924100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5675.0,
+          "close": 5675.0,
+          "volume": 24586500.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5590.0,
+          "close": 5590.0,
+          "volume": 25558800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5382.0,
+          "close": 5382.0,
+          "volume": 33719100.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5935.0,
+          "close": 5935.0,
+          "volume": 25866300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 6027.0,
+          "close": 6027.0,
+          "volume": 31698300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4062.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 6
+    },
+    {
+      "stock_code": "8306",
+      "stock_name": "三菱ＵＦＪフィナンシャル・グループ",
+      "market": "",
+      "sector": "銀行",
+      "ranking_price": 2997.5,
+      "ranking_trading_value": 147533652750.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3059.0,
+          "close": 3059.0,
+          "volume": 48435100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3031.0,
+          "close": 3031.0,
+          "volume": 33132400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2960.5,
+          "close": 2960.5,
+          "volume": 50469500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2920.5,
+          "close": 2920.5,
+          "volume": 67935500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2992.5,
+          "close": 2992.5,
+          "volume": 34520700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2997.5,
+          "close": 2997.5,
+          "volume": 49218900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8306.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 7
+    },
+    {
+      "stock_code": "5803",
+      "stock_name": "フジクラ",
+      "market": "",
+      "sector": "鉄鋼・非鉄",
+      "ranking_price": 2415.0,
+      "ranking_trading_value": 137286954000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2287.0,
+          "close": 2287.0,
+          "volume": 48882900.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2243.0,
+          "close": 2243.0,
+          "volume": 42173800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2248.0,
+          "close": 2248.0,
+          "volume": 44547500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2273.0,
+          "close": 2273.0,
+          "volume": 50865900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2403.5,
+          "close": 2403.5,
+          "volume": 52671700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2415.0,
+          "close": 2415.0,
+          "volume": 56847600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5803.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 8
+    },
+    {
+      "stock_code": "6976",
+      "stock_name": "太陽誘電",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 7932.0,
+      "ranking_trading_value": 127342707600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7070.0,
+          "close": 7070.0,
+          "volume": 21004600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7204.0,
+          "close": 7204.0,
+          "volume": 17963300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7206.0,
+          "close": 7206.0,
+          "volume": 19178900.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 7332.0,
+          "close": 7332.0,
+          "volume": 18867200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 7821.0,
+          "close": 7821.0,
+          "volume": 18578300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 7932.0,
+          "close": 7932.0,
+          "volume": 16054300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6976.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 9
+    },
+    {
+      "stock_code": "6146",
+      "stock_name": "ディスコ",
+      "market": "",
+      "sector": "機械",
+      "ranking_price": 46630.0,
+      "ranking_trading_value": 123574163000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 43310.0,
+          "close": 43310.0,
+          "volume": 1839400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 44390.0,
+          "close": 44390.0,
+          "volume": 1486700.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 43890.0,
+          "close": 43890.0,
+          "volume": 1842200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 44730.0,
+          "close": 44730.0,
+          "volume": 2690600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 46810.0,
+          "close": 46810.0,
+          "volume": 2550500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 46630.0,
+          "close": 46630.0,
+          "volume": 2650100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6146.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 10
+    },
+    {
+      "stock_code": "7974",
+      "stock_name": "任天堂",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 9000.0,
+      "ranking_trading_value": 117834300000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 8763.0,
+          "close": 8763.0,
+          "volume": 12467400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 8548.0,
+          "close": 8548.0,
+          "volume": 9996700.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 8370.0,
+          "close": 8370.0,
+          "volume": 9736200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 8328.0,
+          "close": 8328.0,
+          "volume": 8611100.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 8559.0,
+          "close": 8559.0,
+          "volume": 8286000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 9000.0,
+          "close": 9000.0,
+          "volume": 13092700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7974.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 11
+    },
+    {
+      "stock_code": "8411",
+      "stock_name": "みずほフィナンシャルグループ",
+      "market": "",
+      "sector": "銀行",
+      "ranking_price": 7353.0,
+      "ranking_trading_value": 110900887200.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7347.0,
+          "close": 7347.0,
+          "volume": 11414200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7231.0,
+          "close": 7231.0,
+          "volume": 9736900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7026.0,
+          "close": 7026.0,
+          "volume": 13395700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6957.0,
+          "close": 6957.0,
+          "volume": 13157800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 7218.0,
+          "close": 7218.0,
+          "volume": 8352100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 7353.0,
+          "close": 7353.0,
+          "volume": 15082400.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8411.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 12
+    },
+    {
+      "stock_code": "6723",
+      "stock_name": "ルネサスエレクトロニクス",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 2659.5,
+      "ranking_trading_value": 110749026600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2639.0,
+          "close": 2639.0,
+          "volume": 9533800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2785.0,
+          "close": 2785.0,
+          "volume": 10084300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2744.5,
+          "close": 2744.5,
+          "volume": 12351500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2757.0,
+          "close": 2757.0,
+          "volume": 10279900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2891.5,
+          "close": 2891.5,
+          "volume": 11586900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2659.5,
+          "close": 2659.5,
+          "volume": 41642800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6723.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 13
+    },
+    {
+      "stock_code": "6981",
+      "stock_name": "村田製作所",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 5573.0,
+      "ranking_trading_value": 97720325800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5103.0,
+          "close": 5103.0,
+          "volume": 18351000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5269.0,
+          "close": 5269.0,
+          "volume": 12303300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5240.0,
+          "close": 5240.0,
+          "volume": 13937400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5281.0,
+          "close": 5281.0,
+          "volume": 14780400.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5598.0,
+          "close": 5598.0,
+          "volume": 15733800.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5573.0,
+          "close": 5573.0,
+          "volume": 17534600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6981.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 14
+    },
+    {
+      "stock_code": "6758",
+      "stock_name": "ソニーグループ",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 4084.0,
+      "ranking_trading_value": 97156318000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4091.0,
+          "close": 4091.0,
+          "volume": 17421400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4178.0,
+          "close": 4178.0,
+          "volume": 12702900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4151.0,
+          "close": 4151.0,
+          "volume": 14932700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4020.0,
+          "close": 4020.0,
+          "volume": 15940400.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4056.0,
+          "close": 4056.0,
+          "volume": 13850500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4084.0,
+          "close": 4084.0,
+          "volume": 23789500.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6758.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 15
+    },
+    {
+      "stock_code": "6501",
+      "stock_name": "日立製作所",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 5689.0,
+      "ranking_trading_value": 91940497900.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5306.0,
+          "close": 5306.0,
+          "volume": 16778600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5415.0,
+          "close": 5415.0,
+          "volume": 8730800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5420.0,
+          "close": 5420.0,
+          "volume": 7239500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5394.0,
+          "close": 5394.0,
+          "volume": 8765500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5599.0,
+          "close": 5599.0,
+          "volume": 9265100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5689.0,
+          "close": 5689.0,
+          "volume": 16161100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6501.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 16
+    },
+    {
+      "stock_code": "6098",
+      "stock_name": "リクルートホールディングス",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 16600.0,
+      "ranking_trading_value": 91685120000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 16080.0,
+          "close": 16080.0,
+          "volume": 5158400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 16550.0,
+          "close": 16550.0,
+          "volume": 3836300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 16675.0,
+          "close": 16675.0,
+          "volume": 2721600.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 16800.0,
+          "close": 16800.0,
+          "volume": 3499500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 17020.0,
+          "close": 17020.0,
+          "volume": 2809300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 16600.0,
+          "close": 16600.0,
+          "volume": 5523200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6098.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 17
+    },
+    {
+      "stock_code": "8316",
+      "stock_name": "三井住友フィナンシャルグループ",
+      "market": "",
+      "sector": "銀行",
+      "ranking_price": 2899.0,
+      "ranking_trading_value": 90193108200.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2920.5,
+          "close": 2920.5,
+          "volume": 36919800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2905.0,
+          "close": 2905.0,
+          "volume": 21267900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2853.0,
+          "close": 2853.0,
+          "volume": 24376600.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2827.5,
+          "close": 2827.5,
+          "volume": 29864900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2878.0,
+          "close": 2878.0,
+          "volume": 20614100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2899.0,
+          "close": 2899.0,
+          "volume": 31111800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8316.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 18
+    },
+    {
+      "stock_code": "5801",
+      "stock_name": "古河電気工業",
+      "market": "",
+      "sector": "鉄鋼・非鉄",
+      "ranking_price": 2132.0,
+      "ranking_trading_value": 86229166400.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1961.5,
+          "close": 1961.5,
+          "volume": 37278200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1979.5,
+          "close": 1979.5,
+          "volume": 32788000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1975.0,
+          "close": 1975.0,
+          "volume": 31974100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1975.0,
+          "close": 1975.0,
+          "volume": 37992700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2113.0,
+          "close": 2113.0,
+          "volume": 38366600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2132.0,
+          "close": 2132.0,
+          "volume": 40445200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5801.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 19
+    },
+    {
+      "stock_code": "7011",
+      "stock_name": "三菱重工業",
+      "market": "",
+      "sector": "機械",
+      "ranking_price": 3162.0,
+      "ranking_trading_value": 85038511800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3017.0,
+          "close": 3017.0,
+          "volume": 18570700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3005.0,
+          "close": 3005.0,
+          "volume": 24565000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3030.0,
+          "close": 3030.0,
+          "volume": 17705800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3050.0,
+          "close": 3050.0,
+          "volume": 19043600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3089.0,
+          "close": 3089.0,
+          "volume": 17885400.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3162.0,
+          "close": 3162.0,
+          "volume": 26893900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7011.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 20
+    },
+    {
+      "stock_code": "7203",
+      "stock_name": "トヨタ自動車",
+      "market": "",
+      "sector": "自動車・輸送機",
+      "ranking_price": 3314.0,
+      "ranking_trading_value": 79195320800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3365.0,
+          "close": 3365.0,
+          "volume": 17300600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3450.0,
+          "close": 3450.0,
+          "volume": 15701900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3429.0,
+          "close": 3429.0,
+          "volume": 16173300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3319.0,
+          "close": 3319.0,
+          "volume": 19850600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3273.0,
+          "close": 3273.0,
+          "volume": 17128800.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3314.0,
+          "close": 3314.0,
+          "volume": 23897200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7203.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 21
+    },
+    {
+      "stock_code": "8766",
+      "stock_name": "東京海上ホールディングス",
+      "market": "",
+      "sector": "金融（除く銀行）",
+      "ranking_price": 560.7999877929688,
+      "ranking_trading_value": 78300352375.62256,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 583.5999755859375,
+          "close": 583.5999755859375,
+          "volume": 84022200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 555.4000244140625,
+          "close": 555.4000244140625,
+          "volume": 111269500.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 543.5999755859375,
+          "close": 543.5999755859375,
+          "volume": 116463200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 542.2000122070312,
+          "close": 542.2000122070312,
+          "volume": 86324200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 548.7000122070312,
+          "close": 548.7000122070312,
+          "volume": 85956700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 560.7999877929688,
+          "close": 560.7999877929688,
+          "volume": 139622600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8766.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 22
+    },
+    {
+      "stock_code": "9983",
+      "stock_name": "ファーストリテイリング",
+      "market": "",
+      "sector": "小売",
+      "ranking_price": 76550.0,
+      "ranking_trading_value": 74360670000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 75270.0,
+          "close": 75270.0,
+          "volume": 1729900.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 77550.0,
+          "close": 77550.0,
+          "volume": 902900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 76910.0,
+          "close": 76910.0,
+          "volume": 997400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 75530.0,
+          "close": 75530.0,
+          "volume": 1058700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 75810.0,
+          "close": 75810.0,
+          "volume": 744900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 76550.0,
+          "close": 76550.0,
+          "volume": 971400.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9983.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 23
+    },
+    {
+      "stock_code": "8058",
+      "stock_name": "三菱商事",
+      "market": "",
+      "sector": "商社・卸売",
+      "ranking_price": 4961.0,
+      "ranking_trading_value": 71795095900.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5149.0,
+          "close": 5149.0,
+          "volume": 7907100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5146.0,
+          "close": 5146.0,
+          "volume": 7224900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5078.0,
+          "close": 5078.0,
+          "volume": 6997600.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4946.0,
+          "close": 4946.0,
+          "volume": 8052800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4910.0,
+          "close": 4910.0,
+          "volume": 12051400.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4961.0,
+          "close": 4961.0,
+          "volume": 14471900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8058.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 24
+    },
+    {
+      "stock_code": "6701",
+      "stock_name": "日本電気",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 5389.0,
+      "ranking_trading_value": 67370044600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5367.0,
+          "close": 5367.0,
+          "volume": 8274600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5246.0,
+          "close": 5246.0,
+          "volume": 6083900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5340.0,
+          "close": 5340.0,
+          "volume": 6024400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5280.0,
+          "close": 5280.0,
+          "volume": 5203100.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5463.0,
+          "close": 5463.0,
+          "volume": 6821800.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5389.0,
+          "close": 5389.0,
+          "volume": 12501400.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6701.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 25
+    },
+    {
+      "stock_code": "4502",
+      "stock_name": "武田薬品工業",
+      "market": "",
+      "sector": "医薬品",
+      "ranking_price": 6787.0,
+      "ranking_trading_value": 62686089400.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7102.0,
+          "close": 7102.0,
+          "volume": 4273800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7255.0,
+          "close": 7255.0,
+          "volume": 3547900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7125.0,
+          "close": 7125.0,
+          "volume": 4418200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6858.0,
+          "close": 6858.0,
+          "volume": 5623700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 6800.0,
+          "close": 6800.0,
+          "volume": 7871600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 6787.0,
+          "close": 6787.0,
+          "volume": 9236200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4502.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 26
+    },
+    {
+      "stock_code": "9433",
+      "stock_name": "ＫＤＤＩ",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 2878.0,
+      "ranking_trading_value": 60098396000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2861.5,
+          "close": 2861.5,
+          "volume": 13615200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2850.0,
+          "close": 2850.0,
+          "volume": 6910800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2857.0,
+          "close": 2857.0,
+          "volume": 6733800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2812.0,
+          "close": 2812.0,
+          "volume": 9628200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2828.5,
+          "close": 2828.5,
+          "volume": 7805600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2878.0,
+          "close": 2878.0,
+          "volume": 20882000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9433.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 27
+    },
+    {
+      "stock_code": "6525",
+      "stock_name": "ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 5349.0,
+      "ranking_trading_value": 59966569200.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4690.0,
+          "close": 4690.0,
+          "volume": 9280900.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4793.0,
+          "close": 4793.0,
+          "volume": 8019100.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4766.0,
+          "close": 4766.0,
+          "volume": 7667800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5016.0,
+          "close": 5016.0,
+          "volume": 12296700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5384.0,
+          "close": 5384.0,
+          "volume": 13371900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5349.0,
+          "close": 5349.0,
+          "volume": 11210800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6525.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 28
+    },
+    {
+      "stock_code": "6861",
+      "stock_name": "キーエンス",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 15380.0,
+      "ranking_trading_value": 59048434000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 14700.0,
+          "close": 14700.0,
+          "volume": 2485100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 14900.0,
+          "close": 14900.0,
+          "volume": 2456600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 14680.0,
+          "close": 14680.0,
+          "volume": 2812500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 14485.0,
+          "close": 14485.0,
+          "volume": 2945300.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 15110.0,
+          "close": 15110.0,
+          "volume": 2178700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 15380.0,
+          "close": 15380.0,
+          "volume": 3839300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6861.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 29
+    },
+    {
+      "stock_code": "4004",
+      "stock_name": "レゾナック・ホールディングス",
+      "market": "",
+      "sector": "素材・化学",
+      "ranking_price": 14840.0,
+      "ranking_trading_value": 55123180000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 12835.0,
+          "close": 12835.0,
+          "volume": 3980400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 13330.0,
+          "close": 13330.0,
+          "volume": 3524300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 13945.0,
+          "close": 13945.0,
+          "volume": 3964800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 14075.0,
+          "close": 14075.0,
+          "volume": 3988800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 14920.0,
+          "close": 14920.0,
+          "volume": 3577600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 14840.0,
+          "close": 14840.0,
+          "volume": 3714500.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4004.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 30
+    },
+    {
+      "stock_code": "9432",
+      "stock_name": "ＮＴＴ",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 176.1999969482422,
+      "ranking_trading_value": 53849115387.34131,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 175.6999969482422,
+          "close": 175.6999969482422,
+          "volume": 201054200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 176.60000610351562,
+          "close": 176.60000610351562,
+          "volume": 152412700.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 175.5,
+          "close": 175.5,
+          "volume": 160449500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 173.3000030517578,
+          "close": 173.3000030517578,
+          "volume": 164471500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 173.10000610351562,
+          "close": 173.10000610351562,
+          "volume": 158915600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 176.1999969482422,
+          "close": 176.1999969482422,
+          "volume": 305613600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9432.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 31
+    },
+    {
+      "stock_code": "2914",
+      "stock_name": "日本たばこ産業",
+      "market": "",
+      "sector": "食品",
+      "ranking_price": 5950.0,
+      "ranking_trading_value": 53002600000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 6085.0,
+          "close": 6085.0,
+          "volume": 4276400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 6177.0,
+          "close": 6177.0,
+          "volume": 4261900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 6112.0,
+          "close": 6112.0,
+          "volume": 5501000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5903.0,
+          "close": 5903.0,
+          "volume": 7435900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5960.0,
+          "close": 5960.0,
+          "volume": 4178200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5950.0,
+          "close": 5950.0,
+          "volume": 8908000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/2914.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 32
+    },
+    {
+      "stock_code": "8001",
+      "stock_name": "伊藤忠商事",
+      "market": "",
+      "sector": "商社・卸売",
+      "ranking_price": 2259.0,
+      "ranking_trading_value": 52010990100.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2244.5,
+          "close": 2244.5,
+          "volume": 13924500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2256.0,
+          "close": 2256.0,
+          "volume": 7706800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2245.0,
+          "close": 2245.0,
+          "volume": 9213100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2189.5,
+          "close": 2189.5,
+          "volume": 11907100.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2214.0,
+          "close": 2214.0,
+          "volume": 10933300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2259.0,
+          "close": 2259.0,
+          "volume": 23023900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8001.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 33
+    },
+    {
+      "stock_code": "6503",
+      "stock_name": "三菱電機",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 4983.0,
+      "ranking_trading_value": 51320913600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4735.0,
+          "close": 4735.0,
+          "volume": 5439700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4785.0,
+          "close": 4785.0,
+          "volume": 4918900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4858.0,
+          "close": 4858.0,
+          "volume": 5283300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4853.0,
+          "close": 4853.0,
+          "volume": 5727200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4942.0,
+          "close": 4942.0,
+          "volume": 5070100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4983.0,
+          "close": 4983.0,
+          "volume": 10299200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6503.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 34
+    },
+    {
+      "stock_code": "5016",
+      "stock_name": "ＪＸ金属",
+      "market": "",
+      "sector": "鉄鋼・非鉄",
+      "ranking_price": 1955.0,
+      "ranking_trading_value": 49181935000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1831.0,
+          "close": 1831.0,
+          "volume": 23605000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1805.0,
+          "close": 1805.0,
+          "volume": 14863200.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1782.0,
+          "close": 1782.0,
+          "volume": 15729100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1831.0,
+          "close": 1831.0,
+          "volume": 17783000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1940.0,
+          "close": 1940.0,
+          "volume": 18700600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1955.0,
+          "close": 1955.0,
+          "volume": 25157000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5016.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 35
+    },
+    {
+      "stock_code": "6324",
+      "stock_name": "ハーモニック・ドライブ・システムズ",
+      "market": "",
+      "sector": "機械",
+      "ranking_price": 5980.0,
+      "ranking_trading_value": 48418864000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4715.0,
+          "close": 4715.0,
+          "volume": 2650600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4682.0,
+          "close": 4682.0,
+          "volume": 1386400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4713.0,
+          "close": 4713.0,
+          "volume": 1399000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5413.0,
+          "close": 5413.0,
+          "volume": 3790700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5977.0,
+          "close": 5977.0,
+          "volume": 5552700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5980.0,
+          "close": 5980.0,
+          "volume": 8096800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6324.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 36
+    },
+    {
+      "stock_code": "8725",
+      "stock_name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+      "market": "",
+      "sector": "金融（除く銀行）",
+      "ranking_price": 5032.0,
+      "ranking_trading_value": 46731680800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5220.0,
+          "close": 5220.0,
+          "volume": 4401000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5051.0,
+          "close": 5051.0,
+          "volume": 5245600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4962.0,
+          "close": 4962.0,
+          "volume": 4917700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4923.0,
+          "close": 4923.0,
+          "volume": 4852900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4946.0,
+          "close": 4946.0,
+          "volume": 5341200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5032.0,
+          "close": 5032.0,
+          "volume": 9286900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8725.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 37
+    },
+    {
+      "stock_code": "8031",
+      "stock_name": "三井物産",
+      "market": "",
+      "sector": "商社・卸売",
+      "ranking_price": 4572.0,
+      "ranking_trading_value": 45310348800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4548.0,
+          "close": 4548.0,
+          "volume": 7570300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4611.0,
+          "close": 4611.0,
+          "volume": 5003300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4551.0,
+          "close": 4551.0,
+          "volume": 5634300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4420.0,
+          "close": 4420.0,
+          "volume": 7786600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4483.0,
+          "close": 4483.0,
+          "volume": 5291400.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4572.0,
+          "close": 4572.0,
+          "volume": 9910400.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8031.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 38
+    },
+    {
+      "stock_code": "3382",
+      "stock_name": "セブン＆アイ・ホールディングス",
+      "market": "",
+      "sector": "小売",
+      "ranking_price": 2189.0,
+      "ranking_trading_value": 45203287800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2202.0,
+          "close": 2202.0,
+          "volume": 9014500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2212.0,
+          "close": 2212.0,
+          "volume": 4669600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2214.0,
+          "close": 2214.0,
+          "volume": 5421500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2165.5,
+          "close": 2165.5,
+          "volume": 8905500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2170.0,
+          "close": 2170.0,
+          "volume": 6756900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2189.0,
+          "close": 2189.0,
+          "volume": 20650200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/3382.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 39
+    },
+    {
+      "stock_code": "2160",
+      "stock_name": "ジーエヌアイグループ",
+      "market": "",
+      "sector": "医薬品",
+      "ranking_price": 2188.0,
+      "ranking_trading_value": 44192567600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2349.0,
+          "close": 2349.0,
+          "volume": 3256800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2849.0,
+          "close": 2849.0,
+          "volume": 4813900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2851.0,
+          "close": 2851.0,
+          "volume": 6649200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2824.0,
+          "close": 2824.0,
+          "volume": 3813500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2687.0,
+          "close": 2687.0,
+          "volume": 24143600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2188.0,
+          "close": 2188.0,
+          "volume": 20197700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/2160.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 40
+    },
+    {
+      "stock_code": "6954",
+      "stock_name": "ファナック",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 5777.0,
+      "ranking_trading_value": 40111444100.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5426.0,
+          "close": 5426.0,
+          "volume": 6050000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5528.0,
+          "close": 5528.0,
+          "volume": 3042800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5465.0,
+          "close": 5465.0,
+          "volume": 3447400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5575.0,
+          "close": 5575.0,
+          "volume": 5540000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5712.0,
+          "close": 5712.0,
+          "volume": 4136600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5777.0,
+          "close": 5777.0,
+          "volume": 6943300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6954.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 41
+    },
+    {
+      "stock_code": "5802",
+      "stock_name": "住友電気工業",
+      "market": "",
+      "sector": "鉄鋼・非鉄",
+      "ranking_price": 1520.0,
+      "ranking_trading_value": 39647528000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1423.0,
+          "close": 1423.0,
+          "volume": 22229800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1423.0,
+          "close": 1423.0,
+          "volume": 19401000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1420.0,
+          "close": 1420.0,
+          "volume": 17387500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1440.0,
+          "close": 1440.0,
+          "volume": 17874900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1526.5,
+          "close": 1526.5,
+          "volume": 21320500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1520.0,
+          "close": 1520.0,
+          "volume": 26083900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5802.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 42
+    },
+    {
+      "stock_code": "4503",
+      "stock_name": "アステラス製薬",
+      "market": "",
+      "sector": "医薬品",
+      "ranking_price": 2678.5,
+      "ranking_trading_value": 37659174300.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2789.5,
+          "close": 2789.5,
+          "volume": 6979800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2793.0,
+          "close": 2793.0,
+          "volume": 3959200.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2730.0,
+          "close": 2730.0,
+          "volume": 5242100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2630.5,
+          "close": 2630.5,
+          "volume": 8922200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2635.0,
+          "close": 2635.0,
+          "volume": 7285000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2678.5,
+          "close": 2678.5,
+          "volume": 14059800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4503.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 43
+    },
+    {
+      "stock_code": "6532",
+      "stock_name": "ベイカレント",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 14850.0,
+      "ranking_trading_value": 36507240000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 14285.0,
+          "close": 14285.0,
+          "volume": 3056000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 14165.0,
+          "close": 14165.0,
+          "volume": 2256300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 14350.0,
+          "close": 14350.0,
+          "volume": 1784300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 14415.0,
+          "close": 14415.0,
+          "volume": 1747700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 14400.0,
+          "close": 14400.0,
+          "volume": 1925400.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 14850.0,
+          "close": 14850.0,
+          "volume": 2458400.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6532.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 44
+    },
+    {
+      "stock_code": "6752",
+      "stock_name": "パナソニック　ホールディングス",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 2949.0,
+      "ranking_trading_value": 36497708700.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2912.5,
+          "close": 2912.5,
+          "volume": 13742800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2914.5,
+          "close": 2914.5,
+          "volume": 9626900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2858.0,
+          "close": 2858.0,
+          "volume": 10594100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2854.5,
+          "close": 2854.5,
+          "volume": 10097900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2950.0,
+          "close": 2950.0,
+          "volume": 9814500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2949.0,
+          "close": 2949.0,
+          "volume": 12376300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6752.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 45
+    },
+    {
+      "stock_code": "6762",
+      "stock_name": "ＴＤＫ",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 2602.5,
+      "ranking_trading_value": 34863610500.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2367.5,
+          "close": 2367.5,
+          "volume": 12144700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2463.0,
+          "close": 2463.0,
+          "volume": 8249500.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2465.0,
+          "close": 2465.0,
+          "volume": 7154000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2517.5,
+          "close": 2517.5,
+          "volume": 10913900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2591.5,
+          "close": 2591.5,
+          "volume": 10619500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2602.5,
+          "close": 2602.5,
+          "volume": 13396200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6762.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 46
+    },
+    {
+      "stock_code": "6702",
+      "stock_name": "富士通",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 3878.0,
+      "ranking_trading_value": 33716495400.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3955.0,
+          "close": 3955.0,
+          "volume": 12716300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3769.0,
+          "close": 3769.0,
+          "volume": 16642500.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3810.0,
+          "close": 3810.0,
+          "volume": 8255100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3740.0,
+          "close": 3740.0,
+          "volume": 7654800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3889.0,
+          "close": 3889.0,
+          "volume": 7057300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3878.0,
+          "close": 3878.0,
+          "volume": 8694300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6702.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 47
+    },
+    {
+      "stock_code": "8591",
+      "stock_name": "オリックス",
+      "market": "",
+      "sector": "金融（除く銀行）",
+      "ranking_price": 5260.0,
+      "ranking_trading_value": 33453074000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5189.0,
+          "close": 5189.0,
+          "volume": 3471300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5208.0,
+          "close": 5208.0,
+          "volume": 2324800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5102.0,
+          "close": 5102.0,
+          "volume": 3290200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5073.0,
+          "close": 5073.0,
+          "volume": 3945000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5181.0,
+          "close": 5181.0,
+          "volume": 3098700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5260.0,
+          "close": 5260.0,
+          "volume": 6359900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8591.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 48
+    },
+    {
+      "stock_code": "3436",
+      "stock_name": "ＳＵＭＣＯ",
+      "market": "",
+      "sector": "建設・資材",
+      "ranking_price": 2367.0,
+      "ranking_trading_value": 33254693100.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2095.5,
+          "close": 2095.5,
+          "volume": 10658700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2143.5,
+          "close": 2143.5,
+          "volume": 7569500.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2111.5,
+          "close": 2111.5,
+          "volume": 8011000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2195.0,
+          "close": 2195.0,
+          "volume": 11762300.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2351.0,
+          "close": 2351.0,
+          "volume": 11691300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2367.0,
+          "close": 2367.0,
+          "volume": 14049300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/3436.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 49
+    },
+    {
+      "stock_code": "7013",
+      "stock_name": "ＩＨＩ",
+      "market": "",
+      "sector": "機械",
+      "ranking_price": 2409.5,
+      "ranking_trading_value": 32268264950.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2667.5,
+          "close": 2667.5,
+          "volume": 11635000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2600.0,
+          "close": 2600.0,
+          "volume": 15253100.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2522.5,
+          "close": 2522.5,
+          "volume": 11670000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2456.5,
+          "close": 2456.5,
+          "volume": 10818800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2375.5,
+          "close": 2375.5,
+          "volume": 23928600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2409.5,
+          "close": 2409.5,
+          "volume": 13392100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7013.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 50
+    },
+    {
+      "stock_code": "8750",
+      "stock_name": "第一ライフグループ",
+      "market": "",
+      "sector": "金融（除く銀行）",
+      "ranking_price": 1716.5,
+      "ranking_trading_value": 31592525800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1733.0,
+          "close": 1733.0,
+          "volume": 9812500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1710.0,
+          "close": 1710.0,
+          "volume": 7773600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1683.5,
+          "close": 1683.5,
+          "volume": 11630400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1664.0,
+          "close": 1664.0,
+          "volume": 9294700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1712.0,
+          "close": 1712.0,
+          "volume": 11745600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1716.5,
+          "close": 1716.5,
+          "volume": 18405200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8750.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 51
+    },
+    {
+      "stock_code": "4063",
+      "stock_name": "信越化学工業",
+      "market": "",
+      "sector": "素材・化学",
+      "ranking_price": 5638.0,
+      "ranking_trading_value": 31580693200.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5466.0,
+          "close": 5466.0,
+          "volume": 7584400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 5456.0,
+          "close": 5456.0,
+          "volume": 4744000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5383.0,
+          "close": 5383.0,
+          "volume": 5117400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 5354.0,
+          "close": 5354.0,
+          "volume": 6419500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 5589.0,
+          "close": 5589.0,
+          "volume": 6587400.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 5638.0,
+          "close": 5638.0,
+          "volume": 5601400.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4063.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 52
+    },
+    {
+      "stock_code": "9434",
+      "stock_name": "ソフトバンク",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 245.8999938964844,
+      "ranking_trading_value": 31288659483.38013,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 244.6000061035156,
+          "close": 244.6000061035156,
+          "volume": 72023300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 244.6000061035156,
+          "close": 244.6000061035156,
+          "volume": 48396300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 245.3999938964844,
+          "close": 245.3999938964844,
+          "volume": 60998800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 241.0,
+          "close": 241.0,
+          "volume": 72758200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 243.8999938964844,
+          "close": 243.8999938964844,
+          "volume": 61477100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 245.8999938964844,
+          "close": 245.8999938964844,
+          "volume": 127241400.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9434.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 53
+    },
+    {
+      "stock_code": "4568",
+      "stock_name": "第一三共",
+      "market": "",
+      "sector": "医薬品",
+      "ranking_price": 2975.0,
+      "ranking_trading_value": 30891507500.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2920.0,
+          "close": 2920.0,
+          "volume": 7016700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2983.5,
+          "close": 2983.5,
+          "volume": 5021900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2921.0,
+          "close": 2921.0,
+          "volume": 5151600.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2849.0,
+          "close": 2849.0,
+          "volume": 6213400.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2866.0,
+          "close": 2866.0,
+          "volume": 5389100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2975.0,
+          "close": 2975.0,
+          "volume": 10383700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4568.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 54
+    },
+    {
+      "stock_code": "8002",
+      "stock_name": "丸紅",
+      "market": "",
+      "sector": "商社・卸売",
+      "ranking_price": 4571.0,
+      "ranking_trading_value": 30213395800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4591.0,
+          "close": 4591.0,
+          "volume": 4372000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4565.0,
+          "close": 4565.0,
+          "volume": 4550300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4392.0,
+          "close": 4392.0,
+          "volume": 7410200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4369.0,
+          "close": 4369.0,
+          "volume": 4143200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4494.0,
+          "close": 4494.0,
+          "volume": 4444200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4571.0,
+          "close": 4571.0,
+          "volume": 6609800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8002.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 55
+    },
+    {
+      "stock_code": "6902",
+      "stock_name": "デンソー",
+      "market": "",
+      "sector": "自動車・輸送機",
+      "ranking_price": 1947.0,
+      "ranking_trading_value": 29948754000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1971.0,
+          "close": 1971.0,
+          "volume": 7522200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1997.5,
+          "close": 1997.5,
+          "volume": 5930300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1967.0,
+          "close": 1967.0,
+          "volume": 7761000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1951.5,
+          "close": 1951.5,
+          "volume": 9063700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1937.5,
+          "close": 1937.5,
+          "volume": 9866900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1947.0,
+          "close": 1947.0,
+          "volume": 15382000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6902.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 56
+    },
+    {
+      "stock_code": "7751",
+      "stock_name": "キヤノン",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 4909.0,
+      "ranking_trading_value": 29683250300.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4909.0,
+          "close": 4909.0,
+          "volume": 3430500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4946.0,
+          "close": 4946.0,
+          "volume": 1618600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4891.0,
+          "close": 4891.0,
+          "volume": 2887200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4824.0,
+          "close": 4824.0,
+          "volume": 3092500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4842.0,
+          "close": 4842.0,
+          "volume": 2499500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4909.0,
+          "close": 4909.0,
+          "volume": 6046700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7751.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 57
+    },
+    {
+      "stock_code": "7267",
+      "stock_name": "本田技研工業",
+      "market": "",
+      "sector": "自動車・輸送機",
+      "ranking_price": 1783.0,
+      "ranking_trading_value": 29430376300.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1800.0,
+          "close": 1800.0,
+          "volume": 15055400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1854.5,
+          "close": 1854.5,
+          "volume": 8105000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1859.5,
+          "close": 1859.5,
+          "volume": 10877400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1803.0,
+          "close": 1803.0,
+          "volume": 13132300.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1780.5,
+          "close": 1780.5,
+          "volume": 12394600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1783.0,
+          "close": 1783.0,
+          "volume": 16506100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7267.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 58
+    },
+    {
+      "stock_code": "8015",
+      "stock_name": "豊田通商",
+      "market": "",
+      "sector": "商社・卸売",
+      "ranking_price": 6082.0,
+      "ranking_trading_value": 28359149600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 6106.0,
+          "close": 6106.0,
+          "volume": 2381000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 6182.0,
+          "close": 6182.0,
+          "volume": 1309400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 6106.0,
+          "close": 6106.0,
+          "volume": 1617300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6032.0,
+          "close": 6032.0,
+          "volume": 1392800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 6068.0,
+          "close": 6068.0,
+          "volume": 1874000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 6082.0,
+          "close": 6082.0,
+          "volume": 4662800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8015.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 59
+    },
+    {
+      "stock_code": "9766",
+      "stock_name": "コナミグループ",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 31510.0,
+      "ranking_trading_value": 27634270000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 31820.0,
+          "close": 31820.0,
+          "volume": 764600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 31810.0,
+          "close": 31810.0,
+          "volume": 420700.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 31210.0,
+          "close": 31210.0,
+          "volume": 590000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 30190.0,
+          "close": 30190.0,
+          "volume": 1308200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 30300.0,
+          "close": 30300.0,
+          "volume": 695200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 31510.0,
+          "close": 31510.0,
+          "volume": 877000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9766.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 60
+    },
+    {
+      "stock_code": "8267",
+      "stock_name": "イオン",
+      "market": "",
+      "sector": "小売",
+      "ranking_price": 1101.0,
+      "ranking_trading_value": 27063681000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1145.0,
+          "close": 1145.0,
+          "volume": 13814100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1187.0,
+          "close": 1187.0,
+          "volume": 11171000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1171.5,
+          "close": 1171.5,
+          "volume": 9565400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1123.5,
+          "close": 1123.5,
+          "volume": 10710500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1123.0,
+          "close": 1123.0,
+          "volume": 8983600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1101.0,
+          "close": 1101.0,
+          "volume": 24581000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8267.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 61
+    },
+    {
+      "stock_code": "6594",
+      "stock_name": "ニデック",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 2105.0,
+      "ranking_trading_value": 26848854000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1725.0,
+          "close": 1725.0,
+          "volume": 5528400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1797.0,
+          "close": 1797.0,
+          "volume": 4499100.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1822.0,
+          "close": 1822.0,
+          "volume": 7539600.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1880.0,
+          "close": 1880.0,
+          "volume": 7353000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2026.0,
+          "close": 2026.0,
+          "volume": 10451700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2105.0,
+          "close": 2105.0,
+          "volume": 12754800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6594.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 62
+    },
+    {
+      "stock_code": "6506",
+      "stock_name": "安川電機",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 4091.0,
+      "ranking_trading_value": 26594772800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3678.0,
+          "close": 3678.0,
+          "volume": 3673200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3694.0,
+          "close": 3694.0,
+          "volume": 2359000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3714.0,
+          "close": 3714.0,
+          "volume": 2082300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3841.0,
+          "close": 3841.0,
+          "volume": 4324500.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4089.0,
+          "close": 4089.0,
+          "volume": 6276900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4091.0,
+          "close": 4091.0,
+          "volume": 6500800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6506.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 63
+    },
+    {
+      "stock_code": "8309",
+      "stock_name": "三井住友トラストグループ",
+      "market": "",
+      "sector": "銀行",
+      "ranking_price": 1614.5,
+      "ranking_trading_value": 26421615400.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1621.5,
+          "close": 1621.5,
+          "volume": 12316500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1615.0,
+          "close": 1615.0,
+          "volume": 8114600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1570.5,
+          "close": 1570.5,
+          "volume": 10400200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1563.0,
+          "close": 1563.0,
+          "volume": 13048900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1586.5,
+          "close": 1586.5,
+          "volume": 8620500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1614.5,
+          "close": 1614.5,
+          "volume": 16365200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8309.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 64
+    },
+    {
+      "stock_code": "7735",
+      "stock_name": "ＳＣＲＥＥＮホールディングス",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 7897.0,
+      "ranking_trading_value": 26312804000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7073.0,
+          "close": 7073.0,
+          "volume": 2673700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7301.0,
+          "close": 7301.0,
+          "volume": 1604300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7216.0,
+          "close": 7216.0,
+          "volume": 1414800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 7484.0,
+          "close": 7484.0,
+          "volume": 2174800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 7975.0,
+          "close": 7975.0,
+          "volume": 2388600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 7897.0,
+          "close": 7897.0,
+          "volume": 3332000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7735.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 65
+    },
+    {
+      "stock_code": "5020",
+      "stock_name": "ＥＮＥＯＳホールディングス",
+      "market": "",
+      "sector": "エネルギー資源",
+      "ranking_price": 1174.5,
+      "ranking_trading_value": 26036081100.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1163.0,
+          "close": 1163.0,
+          "volume": 12761400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1163.0,
+          "close": 1163.0,
+          "volume": 7204200.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1145.5,
+          "close": 1145.5,
+          "volume": 8495000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1124.0,
+          "close": 1124.0,
+          "volume": 9704900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1149.0,
+          "close": 1149.0,
+          "volume": 7988200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1174.5,
+          "close": 1174.5,
+          "volume": 22167800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5020.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 66
+    },
+    {
+      "stock_code": "4519",
+      "stock_name": "中外製薬",
+      "market": "",
+      "sector": "医薬品",
+      "ranking_price": 7093.0,
+      "ranking_trading_value": 25688718100.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7214.0,
+          "close": 7214.0,
+          "volume": 2551300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7258.0,
+          "close": 7258.0,
+          "volume": 1659900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7158.0,
+          "close": 7158.0,
+          "volume": 2274000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6979.0,
+          "close": 6979.0,
+          "volume": 3427300.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 7042.0,
+          "close": 7042.0,
+          "volume": 2706700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 7093.0,
+          "close": 7093.0,
+          "volume": 3621700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4519.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 67
+    },
+    {
+      "stock_code": "9022",
+      "stock_name": "東海旅客鉄道",
+      "market": "",
+      "sector": "運輸・物流",
+      "ranking_price": 4366.0,
+      "ranking_trading_value": 24978759200.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4380.0,
+          "close": 4380.0,
+          "volume": 2348200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4452.0,
+          "close": 4452.0,
+          "volume": 1690000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4448.0,
+          "close": 4448.0,
+          "volume": 1972800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4334.0,
+          "close": 4334.0,
+          "volume": 2198200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4346.0,
+          "close": 4346.0,
+          "volume": 2659800.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4366.0,
+          "close": 4366.0,
+          "volume": 5721200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9022.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 68
+    },
+    {
+      "stock_code": "6787",
+      "stock_name": "メイコー",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 10630.0,
+      "ranking_trading_value": 24103525000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 9260.0,
+          "close": 9260.0,
+          "volume": 2563600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 9480.0,
+          "close": 9480.0,
+          "volume": 1364400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 9550.0,
+          "close": 9550.0,
+          "volume": 1283300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 9310.0,
+          "close": 9310.0,
+          "volume": 1596800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 10810.0,
+          "close": 10810.0,
+          "volume": 1917100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 10630.0,
+          "close": 10630.0,
+          "volume": 2267500.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6787.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 69
+    },
+    {
+      "stock_code": "7453",
+      "stock_name": "良品計画",
+      "market": "",
+      "sector": "小売",
+      "ranking_price": 4603.0,
+      "ranking_trading_value": 23917188000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4848.0,
+          "close": 4848.0,
+          "volume": 5138000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4821.0,
+          "close": 4821.0,
+          "volume": 2018400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4785.0,
+          "close": 4785.0,
+          "volume": 2080300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4649.0,
+          "close": 4649.0,
+          "volume": 3227900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4655.0,
+          "close": 4655.0,
+          "volume": 1969300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4603.0,
+          "close": 4603.0,
+          "volume": 5196000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7453.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 70
+    },
+    {
+      "stock_code": "5108",
+      "stock_name": "ブリヂストン",
+      "market": "",
+      "sector": "自動車・輸送機",
+      "ranking_price": 4315.0,
+      "ranking_trading_value": 23173707500.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4305.0,
+          "close": 4305.0,
+          "volume": 4728400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4384.0,
+          "close": 4384.0,
+          "volume": 3155600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4389.0,
+          "close": 4389.0,
+          "volume": 2909900.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4338.0,
+          "close": 4338.0,
+          "volume": 4375100.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4284.0,
+          "close": 4284.0,
+          "volume": 3358100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4315.0,
+          "close": 4315.0,
+          "volume": 5370500.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5108.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 71
+    },
+    {
+      "stock_code": "8630",
+      "stock_name": "ＳＯＭＰＯホールディングス",
+      "market": "",
+      "sector": "金融（除く銀行）",
+      "ranking_price": 6905.0,
+      "ranking_trading_value": 23064081000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7128.0,
+          "close": 7128.0,
+          "volume": 2309500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 6888.0,
+          "close": 6888.0,
+          "volume": 2622600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 6795.0,
+          "close": 6795.0,
+          "volume": 2567700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6728.0,
+          "close": 6728.0,
+          "volume": 2894100.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 6811.0,
+          "close": 6811.0,
+          "volume": 2365000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 6905.0,
+          "close": 6905.0,
+          "volume": 3340200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8630.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 72
+    },
+    {
+      "stock_code": "8308",
+      "stock_name": "りそなホールディングス",
+      "market": "",
+      "sector": "銀行",
+      "ranking_price": 1915.5,
+      "ranking_trading_value": 22968760500.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1906.5,
+          "close": 1906.5,
+          "volume": 15387900.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1900.0,
+          "close": 1900.0,
+          "volume": 12476100.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1865.0,
+          "close": 1865.0,
+          "volume": 11398900.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1846.0,
+          "close": 1846.0,
+          "volume": 11794000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1896.5,
+          "close": 1896.5,
+          "volume": 10499700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1915.5,
+          "close": 1915.5,
+          "volume": 11991000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8308.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 73
+    },
+    {
+      "stock_code": "8053",
+      "stock_name": "住友商事",
+      "market": "",
+      "sector": "商社・卸売",
+      "ranking_price": 1604.0,
+      "ranking_trading_value": 22945220000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1575.0,
+          "close": 1575.0,
+          "volume": 11538000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1595.0,
+          "close": 1595.0,
+          "volume": 7148900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1578.0,
+          "close": 1578.0,
+          "volume": 8624800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1559.5,
+          "close": 1559.5,
+          "volume": 9283200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1604.0,
+          "close": 1604.0,
+          "volume": 10534000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1604.0,
+          "close": 1604.0,
+          "volume": 14305000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8053.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 74
+    },
+    {
+      "stock_code": "6479",
+      "stock_name": "ミネベアミツミ",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 3398.0,
+      "ranking_trading_value": 22824366000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2867.5,
+          "close": 2867.5,
+          "volume": 4485500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2973.0,
+          "close": 2973.0,
+          "volume": 4763500.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3051.0,
+          "close": 3051.0,
+          "volume": 4076100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3216.0,
+          "close": 3216.0,
+          "volume": 6828700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3349.0,
+          "close": 3349.0,
+          "volume": 5027800.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3398.0,
+          "close": 3398.0,
+          "volume": 6717000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6479.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 75
+    },
+    {
+      "stock_code": "4543",
+      "stock_name": "テルモ",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 2572.5,
+      "ranking_trading_value": 22779487500.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2464.5,
+          "close": 2464.5,
+          "volume": 5536500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2531.0,
+          "close": 2531.0,
+          "volume": 4084600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2574.0,
+          "close": 2574.0,
+          "volume": 7864700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2544.5,
+          "close": 2544.5,
+          "volume": 7521300.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2544.5,
+          "close": 2544.5,
+          "volume": 3399900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2572.5,
+          "close": 2572.5,
+          "volume": 8855000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4543.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 76
+    },
+    {
+      "stock_code": "5401",
+      "stock_name": "日本製鉄",
+      "market": "",
+      "sector": "鉄鋼・非鉄",
+      "ranking_price": 673.7000122070312,
+      "ranking_trading_value": 22763851822.46704,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 670.0,
+          "close": 670.0,
+          "volume": 30928200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 680.4000244140625,
+          "close": 680.4000244140625,
+          "volume": 19642900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 680.7999877929688,
+          "close": 680.7999877929688,
+          "volume": 23437300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 670.2999877929688,
+          "close": 670.2999877929688,
+          "volume": 23580900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 667.2999877929688,
+          "close": 667.2999877929688,
+          "volume": 19284600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 673.7000122070312,
+          "close": 673.7000122070312,
+          "volume": 33789300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5401.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 77
+    },
+    {
+      "stock_code": "8802",
+      "stock_name": "三菱地所",
+      "market": "",
+      "sector": "不動産",
+      "ranking_price": 4153.0,
+      "ranking_trading_value": 22725216000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4017.0,
+          "close": 4017.0,
+          "volume": 4072700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4150.0,
+          "close": 4150.0,
+          "volume": 5008400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4146.0,
+          "close": 4146.0,
+          "volume": 4260200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4038.0,
+          "close": 4038.0,
+          "volume": 3608000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4135.0,
+          "close": 4135.0,
+          "volume": 5074300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4153.0,
+          "close": 4153.0,
+          "volume": 5472000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8802.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 78
+    },
+    {
+      "stock_code": "4307",
+      "stock_name": "野村総合研究所",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 7142.0,
+      "ranking_trading_value": 22631569600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7191.0,
+          "close": 7191.0,
+          "volume": 4387500.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7067.0,
+          "close": 7067.0,
+          "volume": 2359400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7099.0,
+          "close": 7099.0,
+          "volume": 2629000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 7028.0,
+          "close": 7028.0,
+          "volume": 2337600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 7170.0,
+          "close": 7170.0,
+          "volume": 1924200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 7142.0,
+          "close": 7142.0,
+          "volume": 3168800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4307.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 79
+    },
+    {
+      "stock_code": "7832",
+      "stock_name": "バンダイナムコホールディングス",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 7162.0,
+      "ranking_trading_value": 22486531400.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 7088.0,
+          "close": 7088.0,
+          "volume": 3489000.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 7197.0,
+          "close": 7197.0,
+          "volume": 1719700.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 7200.0,
+          "close": 7200.0,
+          "volume": 2314200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6934.0,
+          "close": 6934.0,
+          "volume": 2395800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 7005.0,
+          "close": 7005.0,
+          "volume": 2146200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 7162.0,
+          "close": 7162.0,
+          "volume": 3139700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7832.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 80
+    },
+    {
+      "stock_code": "9101",
+      "stock_name": "日本郵船",
+      "market": "",
+      "sector": "運輸・物流",
+      "ranking_price": 6635.0,
+      "ranking_trading_value": 22444878000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 6629.0,
+          "close": 6629.0,
+          "volume": 2588400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 6730.0,
+          "close": 6730.0,
+          "volume": 1484400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 6598.0,
+          "close": 6598.0,
+          "volume": 2001000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6462.0,
+          "close": 6462.0,
+          "volume": 2071200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 6592.0,
+          "close": 6592.0,
+          "volume": 2031500.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 6635.0,
+          "close": 6635.0,
+          "volume": 3382800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9101.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 81
+    },
+    {
+      "stock_code": "7741",
+      "stock_name": "ＨＯＹＡ",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 24910.0,
+      "ranking_trading_value": 22384126000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 24625.0,
+          "close": 24625.0,
+          "volume": 1033300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 25055.0,
+          "close": 25055.0,
+          "volume": 658600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 24685.0,
+          "close": 24685.0,
+          "volume": 865700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 24260.0,
+          "close": 24260.0,
+          "volume": 1034700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 24770.0,
+          "close": 24770.0,
+          "volume": 878000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 24910.0,
+          "close": 24910.0,
+          "volume": 898600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7741.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 82
+    },
+    {
+      "stock_code": "9501",
+      "stock_name": "東京電力ホールディングス",
+      "market": "",
+      "sector": "電力・ガス",
+      "ranking_price": 482.8999938964844,
+      "ranking_trading_value": 22365609797.314453,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 408.7000122070313,
+          "close": 408.7000122070313,
+          "volume": 22859300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 441.1000061035156,
+          "close": 441.1000061035156,
+          "volume": 72552700.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 460.7999877929688,
+          "close": 460.7999877929688,
+          "volume": 59413000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 470.0,
+          "close": 470.0,
+          "volume": 46724600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 486.3999938964844,
+          "close": 486.3999938964844,
+          "volume": 38606800.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 482.8999938964844,
+          "close": 482.8999938964844,
+          "volume": 46315200.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/9501.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 83
+    },
+    {
+      "stock_code": "8604",
+      "stock_name": "野村ホールディングス",
+      "market": "",
+      "sector": "金融（除く銀行）",
+      "ranking_price": 1377.5,
+      "ranking_trading_value": 21204821750.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1353.0,
+          "close": 1353.0,
+          "volume": 11792700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1353.0,
+          "close": 1353.0,
+          "volume": 7030900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1337.0,
+          "close": 1337.0,
+          "volume": 10089800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1329.0,
+          "close": 1329.0,
+          "volume": 14932400.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1351.0,
+          "close": 1351.0,
+          "volume": 10518900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1377.5,
+          "close": 1377.5,
+          "volume": 15393700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8604.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 84
+    },
+    {
+      "stock_code": "8830",
+      "stock_name": "住友不動産",
+      "market": "",
+      "sector": "不動産",
+      "ranking_price": 3578.0,
+      "ranking_trading_value": 20801418600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3537.0,
+          "close": 3537.0,
+          "volume": 4158100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3637.0,
+          "close": 3637.0,
+          "volume": 4479100.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3616.0,
+          "close": 3616.0,
+          "volume": 3177800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3540.0,
+          "close": 3540.0,
+          "volume": 3521200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3580.0,
+          "close": 3580.0,
+          "volume": 2239300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3578.0,
+          "close": 3578.0,
+          "volume": 5813700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/8830.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 85
+    },
+    {
+      "stock_code": "6273",
+      "stock_name": "ＳＭＣ",
+      "market": "",
+      "sector": "機械",
+      "ranking_price": 65500.0,
+      "ranking_trading_value": 20128150000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 60430.0,
+          "close": 60430.0,
+          "volume": 244200.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 61920.0,
+          "close": 61920.0,
+          "volume": 178300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 62510.0,
+          "close": 62510.0,
+          "volume": 177700.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 63230.0,
+          "close": 63230.0,
+          "volume": 252700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 64950.0,
+          "close": 64950.0,
+          "volume": 222300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 65500.0,
+          "close": 65500.0,
+          "volume": 307300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6273.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 86
+    },
+    {
+      "stock_code": "7182",
+      "stock_name": "ゆうちょ銀行",
+      "market": "",
+      "sector": "銀行",
+      "ranking_price": 2766.5,
+      "ranking_trading_value": 20086449900.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2790.0,
+          "close": 2790.0,
+          "volume": 10843800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2776.0,
+          "close": 2776.0,
+          "volume": 7925800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2742.5,
+          "close": 2742.5,
+          "volume": 6213300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2719.0,
+          "close": 2719.0,
+          "volume": 7541000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2759.0,
+          "close": 2759.0,
+          "volume": 5514600.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2766.5,
+          "close": 2766.5,
+          "volume": 7260600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7182.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 87
+    },
+    {
+      "stock_code": "1925",
+      "stock_name": "大和ハウス工業",
+      "market": "",
+      "sector": "建設・資材",
+      "ranking_price": 2291.5,
+      "ranking_trading_value": 19906489650.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2317.5,
+          "close": 2317.5,
+          "volume": 3638300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2340.5,
+          "close": 2340.5,
+          "volume": 2562200.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2316.0,
+          "close": 2316.0,
+          "volume": 3017400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2270.5,
+          "close": 2270.5,
+          "volume": 3542600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2266.5,
+          "close": 2266.5,
+          "volume": 5451100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2291.5,
+          "close": 2291.5,
+          "volume": 8687100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/1925.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 88
+    },
+    {
+      "stock_code": "6871",
+      "stock_name": "日本マイクロニクス",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 10280.0,
+      "ranking_trading_value": 19652276000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 9436.0,
+          "close": 9436.0,
+          "volume": 1407800.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 9691.0,
+          "close": 9691.0,
+          "volume": 1129800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 9419.0,
+          "close": 9419.0,
+          "volume": 1918400.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 9776.0,
+          "close": 9776.0,
+          "volume": 1523800.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 10200.0,
+          "close": 10200.0,
+          "volume": 2013700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 10280.0,
+          "close": 10280.0,
+          "volume": 1911700.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6871.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 89
+    },
+    {
+      "stock_code": "1605",
+      "stock_name": "ＩＮＰＥＸ",
+      "market": "",
+      "sector": "エネルギー資源",
+      "ranking_price": 3252.0,
+      "ranking_trading_value": 19616064000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3364.0,
+          "close": 3364.0,
+          "volume": 3689900.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3265.0,
+          "close": 3265.0,
+          "volume": 5563300.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3228.0,
+          "close": 3228.0,
+          "volume": 4395800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3144.0,
+          "close": 3144.0,
+          "volume": 5360900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3218.0,
+          "close": 3218.0,
+          "volume": 4044200.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3252.0,
+          "close": 3252.0,
+          "volume": 6032000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/1605.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 90
+    },
+    {
+      "stock_code": "1928",
+      "stock_name": "積水ハウス",
+      "market": "",
+      "sector": "建設・資材",
+      "ranking_price": 3208.0,
+      "ranking_trading_value": 19590614400.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3240.0,
+          "close": 3240.0,
+          "volume": 5922300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3308.0,
+          "close": 3308.0,
+          "volume": 2920200.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3264.0,
+          "close": 3264.0,
+          "volume": 3150100.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3199.0,
+          "close": 3199.0,
+          "volume": 4237100.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3185.0,
+          "close": 3185.0,
+          "volume": 3686700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3208.0,
+          "close": 3208.0,
+          "volume": 6106800.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/1928.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 91
+    },
+    {
+      "stock_code": "4452",
+      "stock_name": "花王",
+      "market": "",
+      "sector": "素材・化学",
+      "ranking_price": 4117.0,
+      "ranking_trading_value": 19551221300.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 4151.0,
+          "close": 4151.0,
+          "volume": 4256100.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4178.0,
+          "close": 4178.0,
+          "volume": 1941000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4174.0,
+          "close": 4174.0,
+          "volume": 2649300.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4086.0,
+          "close": 4086.0,
+          "volume": 3111600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4087.0,
+          "close": 4087.0,
+          "volume": 2416100.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4117.0,
+          "close": 4117.0,
+          "volume": 4748900.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4452.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 92
+    },
+    {
+      "stock_code": "6367",
+      "stock_name": "ダイキン工業",
+      "market": "",
+      "sector": "機械",
+      "ranking_price": 23285.0,
+      "ranking_trading_value": 19538443500.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 23295.0,
+          "close": 23295.0,
+          "volume": 1251600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 23305.0,
+          "close": 23305.0,
+          "volume": 718800.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 23420.0,
+          "close": 23420.0,
+          "volume": 900000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 23185.0,
+          "close": 23185.0,
+          "volume": 589900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 23185.0,
+          "close": 23185.0,
+          "volume": 721900.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 23285.0,
+          "close": 23285.0,
+          "volume": 839100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6367.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 93
+    },
+    {
+      "stock_code": "5713",
+      "stock_name": "住友金属鉱山",
+      "market": "",
+      "sector": "鉄鋼・非鉄",
+      "ranking_price": 6158.0,
+      "ranking_trading_value": 19487606800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 6039.0,
+          "close": 6039.0,
+          "volume": 2741300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 6059.0,
+          "close": 6059.0,
+          "volume": 1625000.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 5916.0,
+          "close": 5916.0,
+          "volume": 2575500.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 6000.0,
+          "close": 6000.0,
+          "volume": 2279200.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 6190.0,
+          "close": 6190.0,
+          "volume": 1971700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 6158.0,
+          "close": 6158.0,
+          "volume": 3164600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5713.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 94
+    },
+    {
+      "stock_code": "4901",
+      "stock_name": "富士フイルムホールディングス",
+      "market": "",
+      "sector": "素材・化学",
+      "ranking_price": 3956.0,
+      "ranking_trading_value": 19444135600.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3833.0,
+          "close": 3833.0,
+          "volume": 5693900.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3956.0,
+          "close": 3956.0,
+          "volume": 3189900.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3941.0,
+          "close": 3941.0,
+          "volume": 4559800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3903.0,
+          "close": 3903.0,
+          "volume": 3410300.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3950.0,
+          "close": 3950.0,
+          "volume": 3958800.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3956.0,
+          "close": 3956.0,
+          "volume": 4915100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4901.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 95
+    },
+    {
+      "stock_code": "5706",
+      "stock_name": "三井金属",
+      "market": "",
+      "sector": "鉄鋼・非鉄",
+      "ranking_price": 1258.5,
+      "ranking_trading_value": 19296706350.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1161.5,
+          "close": 1161.5,
+          "volume": 16923700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1168.5,
+          "close": 1168.5,
+          "volume": 9354100.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1164.5,
+          "close": 1164.5,
+          "volume": 9925000.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1183.0,
+          "close": 1183.0,
+          "volume": 15455000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1260.0,
+          "close": 1260.0,
+          "volume": 13217000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1258.5,
+          "close": 1258.5,
+          "volume": 15333100.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/5706.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 96
+    },
+    {
+      "stock_code": "4661",
+      "stock_name": "オリエンタルランド",
+      "market": "",
+      "sector": "情報通信・サービスその他",
+      "ranking_price": 3526.0,
+      "ranking_trading_value": 18678279800.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 3653.0,
+          "close": 3653.0,
+          "volume": 4756600.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 3600.0,
+          "close": 3600.0,
+          "volume": 4715500.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 3604.0,
+          "close": 3604.0,
+          "volume": 4429800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 3522.0,
+          "close": 3522.0,
+          "volume": 4939600.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 3471.0,
+          "close": 3471.0,
+          "volume": 4626300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 3526.0,
+          "close": 3526.0,
+          "volume": 5297300.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/4661.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 97
+    },
+    {
+      "stock_code": "7012",
+      "stock_name": "川崎重工業",
+      "market": "",
+      "sector": "自動車・輸送機",
+      "ranking_price": 1786.5,
+      "ranking_trading_value": 18387729900.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 1804.5,
+          "close": 1804.5,
+          "volume": 12953300.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 1792.0,
+          "close": 1792.0,
+          "volume": 14551600.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 1766.5,
+          "close": 1766.5,
+          "volume": 9493800.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 1771.0,
+          "close": 1771.0,
+          "volume": 10168000.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 1768.5,
+          "close": 1768.5,
+          "volume": 13440700.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 1786.5,
+          "close": 1786.5,
+          "volume": 10292600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/7012.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 98
+    },
+    {
+      "stock_code": "6971",
+      "stock_name": "京セラ",
+      "market": "",
+      "sector": "電機・精密",
+      "ranking_price": 2986.5,
+      "ranking_trading_value": 18151947000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 2810.5,
+          "close": 2810.5,
+          "volume": 5928700.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 2869.0,
+          "close": 2869.0,
+          "volume": 2934400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 2887.5,
+          "close": 2887.5,
+          "volume": 3747200.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 2870.5,
+          "close": 2870.5,
+          "volume": 3969700.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 2946.0,
+          "close": 2946.0,
+          "volume": 3505300.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 2986.5,
+          "close": 2986.5,
+          "volume": 6078000.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/6971.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 99
+    },
+    {
+      "stock_code": "3563",
+      "stock_name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+      "market": "",
+      "sector": "小売",
+      "ranking_price": 4935.0,
+      "ranking_trading_value": 18129216000.0,
+      "recent_prices": [
+        {
+          "date": "2026-12-11",
+          "adj_close": 5055.0,
+          "close": 5055.0,
+          "volume": 9205400.0
+        },
+        {
+          "date": "2026-12-14",
+          "adj_close": 4928.0,
+          "close": 4928.0,
+          "volume": 4769400.0
+        },
+        {
+          "date": "2026-12-15",
+          "adj_close": 4877.0,
+          "close": 4877.0,
+          "volume": 4165600.0
+        },
+        {
+          "date": "2026-12-16",
+          "adj_close": 4847.0,
+          "close": 4847.0,
+          "volume": 3152900.0
+        },
+        {
+          "date": "2026-12-17",
+          "adj_close": 4845.0,
+          "close": 4845.0,
+          "volume": 2749000.0
+        },
+        {
+          "date": "2026-12-18",
+          "adj_close": 4935.0,
+          "close": 4935.0,
+          "volume": 3673600.0
+        }
+      ],
+      "price_data_issue": null,
+      "ohlcv_path": "stocks/3563.csv",
+      "pattern_signals": [],
+      "candidate_sources": [
+        "trading_value_top_100"
+      ],
+      "trading_value_rank": 100
+    }
+  ]
+}
