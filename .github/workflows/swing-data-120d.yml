@@ -3,9 +3,13 @@ name: 日本株120営業日データ更新
 on:
   workflow_dispatch:
   schedule:
-    # Every day at 17:00 JST (08:00 UTC), including weekends and holidays.
-    - cron: '0 8 * * *'
-    # Recover a missed or failed publish at 20:17 and 07:37 JST.
+    # Start after the completed-session cutoff (16:00 JST), avoiding :00 congestion.
+    # 16:37 JST primary; recovery opportunities before the 19:30 analysis.
+    - cron: '37 7 * * *'
+    - cron: '13 8 * * *'
+    - cron: '7 9 * * *'
+    - cron: '7 10 * * *'
+    # Late and next-morning recovery; all scheduled runs skip fresh snapshots.
     - cron: '17 11 * * *'
     - cron: '37 22 * * *'
   push:
@@ -57,27 +61,41 @@ jobs:
           fi
       - name: Check for missed daily update
         id: freshness
-        if: github.event_name == 'schedule' && github.event.schedule != '0 8 * * *'
+        if: github.event_name == 'schedule'
         run: |
           python - <<'PYTHON'
           import os
           from datetime import datetime
           from pathlib import Path
+          from zipfile import BadZipFile, ZipFile
+          import json
 
           from swing_data.collector import JST, read_json, session_window
 
           expected = session_window(datetime.now(JST))[-1]
+          status = {}
+          manifest = {}
+          zip_manifest = {}
           try:
               status = read_json(Path("public-data/bollinger_minus2_status.json"))
-          except (OSError, ValueError):
-              status = {}
+              manifest = read_json(Path("public-data/manifest.json"))
+              with ZipFile("public-data/chatgpt_120d.zip") as archive:
+                  zip_manifest = json.loads(archive.read("manifest.json"))
+          except (OSError, ValueError, BadZipFile, KeyError):
+              pass
           fresh = (
               status.get("expected_date") == expected
               and status.get("source_date") == expected
               and status.get("status") in {"success", "partial"}
               and status.get("evaluated_count", 0) > 0
+              and manifest.get("expected_equity_date") == expected
+              and manifest.get("quality") in {"PASS", "PARTIAL"}
+              and manifest.get("ready_count", 0) > 0
+              and zip_manifest.get("expected_equity_date") == expected
+              and bool(manifest.get("run_id"))
+              and manifest.get("run_id") == zip_manifest.get("run_id") == status.get("source_run_id")
           )
-          message = f"Expected XTKS session {expected}; published {status.get('source_date')}; status {status.get('status')}"
+          message = f"Expected XTKS session {expected}; published {manifest.get('expected_equity_date')}; ZIP {zip_manifest.get('expected_equity_date')}; watchlist {status.get('source_date')}; status {status.get('status')}"
           print(message if fresh else f"::warning::Daily watchlist missing or failed. Recovering. {message}")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
               summary.write(message + (" (up to date)" if fresh else " (recovery started)") + "\n")
