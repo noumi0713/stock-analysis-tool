@@ -1,0 +1,62 @@
+{
+  "generated_at_jst": "2027-01-02T01:06:53.265256+09:00",
+  "source": "yfinance",
+  "interval": "5m",
+  "auto_adjust": false,
+  "lookback_calendar_days": 59,
+  "results": [
+    {
+      "ticker": "7936.T",
+      "days_written": 8,
+      "rows_written": 520
+    },
+    {
+      "ticker": "485A.T",
+      "days_written": 9,
+      "rows_written": 585
+    },
+    {
+      "ticker": "464A.T",
+      "days_written": 10,
+      "rows_written": 650
+    },
+    {
+      "ticker": "5131.T",
+      "days_written": 8,
+      "rows_written": 422
+    },
+    {
+      "ticker": "6203.T",
+      "days_written": 16,
+      "rows_written": 1040
+    },
+    {
+      "ticker": "6613.T",
+      "days_written": 9,
+      "rows_written": 585
+    },
+    {
+      "ticker": "9984.T",
+      "days_written": 10,
+      "rows_written": 651
+    },
+    {
+      "ticker": "5803.T",
+      "days_written": 9,
+      "rows_written": 588
+    },
+    {
+      "ticker": "8306.T",
+      "days_written": 9,
+      "rows_written": 585
+    },
+    {
+      "ticker": "1570.T",
+      "days_written": 8,
+      "rows_written": 523
+    }
+  ],
+  "total_days": 259,
+  "total_bars": 16695,
+  "integrity": "ok"
+}
