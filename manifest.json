@@ -1,0 +1,388 @@
+{
+  "dataset": "technical-data-7y",
+  "purpose": "Permanent latest-only certified technical feature master for ChatGPT analysis",
+  "source": "STEP1 certified equity feature master",
+  "quality": "PASS",
+  "period": {
+    "oldest": "2019-11-15",
+    "latest": "2026-12-30"
+  },
+  "tickers": 3689,
+  "trading_days": 1739,
+  "rows": 5947901,
+  "feature_count": 145,
+  "input_fingerprint": "b68488e90e067de36dd9939ad32416791d6d920f6f5946a499e6bd41cb04a620",
+  "residual_risks": [
+    "TOPIX and TSE Growth 250 unavailable from certified exact-ticker source",
+    "US 2-year yield unavailable; no proxy substituted",
+    "current sector classification is applied historically and can introduce look-ahead bias",
+    "complete historical delisted membership unavailable; survivorship bias remains",
+    "moving windows have expected warm-up NA; recent IPOs have shorter histories"
+  ],
+  "partitioning": [
+    "archive_year",
+    "ticker_bucket"
+  ],
+  "files": [
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 464218,
+      "sha256": "3e7a9c839975e7f6b6b6cad1b354ddf4b7a8ffbccc84dd9f4dbdef37b1c7fc8f"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 917407,
+      "sha256": "36a6c8270a02c358de13bc4a3dba0f0233cbd7fbe940edb7a47401164da69785"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 1412552,
+      "sha256": "ab56e432800e535ba5e9147e0cbd5ba99aeb5ee6bf86049fa746cc5a79cb8926"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 1213904,
+      "sha256": "71e3bb99398211467e8a3957df410deb62e997659290ff5eba37003e287d9e1d"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 638954,
+      "sha256": "7b9c09ca89a6c91bc27746e118576e775936e3e9c02447b20dadb35b2e1213ec"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 1529883,
+      "sha256": "ebe1058a42521e851a3eb458fb353e0e2d0183f57ea5c1739dc7778a078f1b41"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 1271078,
+      "sha256": "4a50a12fd46a7a140287e56090b69a05afe83ec12d8a9d0c5a0d7429fb41345a"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 887557,
+      "sha256": "60b8b24de00941fa66098d4a623dcd62c792b3bcaff8b2eec5a344594ecf7bf7"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2019/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 1005569,
+      "sha256": "9aa24451c058377a700d58b07de4facd6508fec3865d8f19d326b9867ca65395"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 5582132,
+      "sha256": "6ba8b0abba20768b94abb4a2546b9f3618f8f31bb9e95652dc49b79b6c8fddba"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 11859254,
+      "sha256": "6405cc274c4602d9bf6e563cdac3bd3e6aead522582225d0fabd57a1d2c8f004"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 18589538,
+      "sha256": "4b0e0c2a6cff357b35c66fbf0673f58001fa41e49afb887b0d5a8f2c4189a109"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 16208221,
+      "sha256": "f812b7673e16d8939d66fdceed800cac7d273772c398498b2489bd24e5f1834a"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 7885279,
+      "sha256": "6b4e78f41c0575482fc88ec33058dd6b11b0d2532a69beb627a2f159eb6c66d8"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 20162148,
+      "sha256": "14aedb0aab2cbec8c899cadeca69bfc5ea5a0fa4822b326e2c24997fdfe76b7c"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 16940018,
+      "sha256": "6648daf38c0b714bd7282473c79e9788d3d90b9c3f4f9cae1d33a952862dd6ac"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 11645545,
+      "sha256": "ca8eee2c723a3b5e04480b2bdfec9503b1d74573c338990c1af694d2b8d144d4"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2020/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 13192201,
+      "sha256": "71b7920902465396919b92634f4a92474c128f0fe2e22e143d47de39c4d40fe2"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 6229803,
+      "sha256": "5c420ff05cd11ffbd3699b1643440953802f6478eb44671b21f97a6cfc66e12a"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 13269937,
+      "sha256": "213ea292479428981cfe9771dfb863dd86120c959a25deb03e23548e2d7a90e8"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 20471809,
+      "sha256": "5d34ed6af08d731b1224050e9937a5bbad21e03b2fad4ce8b7c6fee0dc264187"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 20028989,
+      "sha256": "c2ebba2a6c23ca0066bc642a986ac2a15e4d68339da760d78655294d2ee7f099"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 8892335,
+      "sha256": "af62d491e7f07a796171bc3a8b54162dbe9ffff19fff7e395a1fc769e3b66283"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 22580313,
+      "sha256": "6b1bf689bb4b6d005fda565bb786f9c04af8fab064ae44b68bbdf687466ccfe8"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 20017989,
+      "sha256": "0816f60d4d4c04c5bdb7d787ba415122850d9a59c3e215a833aa3a0893caa675"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 12847662,
+      "sha256": "39ab5ff280b32dfe999da2b215413c46cfa63ba0257e87048ebdec957eb5be72"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2021/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 14731447,
+      "sha256": "267d600d70a56752c1037d52661185b18f286c9b4aa7733e660cdd5427603582"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 6176704,
+      "sha256": "8963fc6096e0387c3c32204be9763ec739231393c07520861ff273e979f7997c"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 13428661,
+      "sha256": "27cd6aad890d191afcf89c12e84b8a86608377992db4d4646b835d7d0bb6559b"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 19980739,
+      "sha256": "24f26b7967e9a2e853f5052a1b74fdbf876fe517a2ddf680c7df2dbdd9aa20c5"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 21515697,
+      "sha256": "0371cb6a4096dec190af2d54dfca610587b45bf3f6c161fa9a998cae9dda688f"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 9158324,
+      "sha256": "cd623523ba45816268b3cd06e6e345527c38047a2a12130120a5c748488c7d54"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 22502384,
+      "sha256": "0d61eef8ebea8c708a42b747cd48f97286f615d4cee612408f4b4304f76b4cc4"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 21180024,
+      "sha256": "ea5f9117ec9e2b438420d1d0918e97d440973f088fb5c0ea5d83a267e3591f07"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 12742694,
+      "sha256": "668cde5d917949fea5ef4f113a3a98c58b1068a32455598b63b234562c0c992f"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2022/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 15622834,
+      "sha256": "0ef05f0cf558181b7dcb473f910ec92c0f91762ae61cb293c6afc0ad59ee5400"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 6391825,
+      "sha256": "fee6f80f2a9646fab546b2775e90b6303bd575cd1b1a060ece36d8622cc64c0a"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 13932125,
+      "sha256": "4cf363ac16f4e5650cbebdb255296acb2123e09f3f86606cb5a39f8789d259e3"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 20302901,
+      "sha256": "924168ff5acd08c15f4c10fa88866a80b5896e8c898b2a552e38cda495ad27b9"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 22189295,
+      "sha256": "2f4fa908e31dc59a123bee5897d92364cf244fa4df312fd04205b1c30ca4bc9f"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 11382675,
+      "sha256": "60f39e8a215f4ea3b02db0cb90529b2f9671eef779be6a466d27eafa8996a504"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 23053591,
+      "sha256": "df492dc2d0fa753d3a050afb84bf56b983eeaaab0e0a01797fd7af7937ab5eab"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 21998602,
+      "sha256": "dbb2fd442feb62a63c0ebc138422adc3ec438b2291c2d14021c6cd7dbfe22a36"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 13059783,
+      "sha256": "f80725bfed3f1121a5fbbf7b4e50a162afdbc7aadaa1d02436062e7ec198e902"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2023/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 17101009,
+      "sha256": "db1eea8d32e67adaa903af761d63c4ccf3aab58b16df6aac9e7b1c27aff8f2d5"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 7329854,
+      "sha256": "91a2c9230f8773f9ad4bbb0629e2e2c4428bd0857d747b9f2dcb1fe30a74bc58"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 14220132,
+      "sha256": "53ccd8e8e93cc35fd71eac4f33177250e01e91afb85d06f5ca8d9dacb918eb2f"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 20490871,
+      "sha256": "b73b8eac608981688ebf47815d1f9572bdee78d468d81cd7bd4e1b11b949e504"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 22283015,
+      "sha256": "2417ca8867402afaa7ee2b5dd7bbc579f1bc2b5bcaf5bd2dd918f147f51722ea"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 12841854,
+      "sha256": "73352f8693f712e97d8b38ae13367b29440d79dbbc70b4364472c1b9e1c81156"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 23285666,
+      "sha256": "a29b1c3c938ba6ddb61d543af0fc80c1944c7ab4094a8b9e5fa0535a5fba9cca"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 21973708,
+      "sha256": "bea45a7de8035570b97f047cc6c707b401c007494f8cf48f8f94046e1862dc92"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 13162278,
+      "sha256": "7b5e7efb7ade1c4d02d6afe4a9eeae5ea6586553360a23feaa2a0f782f861b4e"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2024/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 17755323,
+      "sha256": "f5f462e6a01fed401df43d7b1eec9e65aab769a4530e50b54f4e725140724921"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 7832372,
+      "sha256": "d11ff3012eee6b0f958b66e4f6bd1cb8402fb11523f148e7c7f90f8ed2bd8212"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 15258196,
+      "sha256": "1e0b4644b8f9f55731fe08f0116680897de7d35cd985e8ca3d40bef68392b446"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 21066327,
+      "sha256": "73a007599bad901d18964a7e2c985dfb94405839b8c61bd79ab22ef7e3bc6896"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 22146275,
+      "sha256": "8a46e9380af47750af06e29d5a2ed41d6490126418ec3cdf4590aac5bc82296c"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 12943407,
+      "sha256": "98f754e277fd58784a2a8ecf76933c73347400acd713c892c136c4ae173b891d"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 22975628,
+      "sha256": "328b10add0d423cd92e3fd2a9381b6f908b98665fa9edd36e9274a96e392eb3b"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 21720611,
+      "sha256": "0615e26465481d383d84c6502da97909f347f77cc5815bfbb7efbabaa830a64f"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 12972485,
+      "sha256": "dda2ad81960f1a74cc43dadcd41abef2d007168fff9ce42685c11800ae10177e"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2025/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 17504755,
+      "sha256": "f9a76947cb8ae128f1e81890ce8597c9148eef5dbf9a7e9ec7ba2e875b7e9109"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=1/data_0.parquet",
+      "size_bytes": 7807226,
+      "sha256": "692eddc523785d5cf096883b199b144a5f585d28a45525ee52c0653a9ccf7ae8"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=2/data_0.parquet",
+      "size_bytes": 15138401,
+      "sha256": "02f6f86b6a06db179cb401caff9d05618499122137ae4fbd4ff3a034afb0aefe"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=3/data_0.parquet",
+      "size_bytes": 21335218,
+      "sha256": "e4dd60ecbd942f806e2248947d647bfbd21c23019a72e5c7a102f162f40abac3"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=4/data_0.parquet",
+      "size_bytes": 23048499,
+      "sha256": "3a2f5076c8f7b37f4820424c3882b1781ef154f0c46ad1a49f90a9d0d45f64dc"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=5/data_0.parquet",
+      "size_bytes": 13483270,
+      "sha256": "5677871ae4295bbc1296850aead2e0e89534430c8dec135ef6f8be73d84c353f"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=6/data_0.parquet",
+      "size_bytes": 23246857,
+      "sha256": "bf56178a3204de6a9075a13f1d7fced380d36c03aaee2ccade7406ea3c0b1b6b"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=7/data_0.parquet",
+      "size_bytes": 21490458,
+      "sha256": "a82e848ec64a27c78869cc20b2564e9483b37c6209f6d9fb3956622f6112eef2"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=8/data_0.parquet",
+      "size_bytes": 12979343,
+      "sha256": "50c509514a7498f567af3846ecccde851c6eaa28b2591ee10ee876caee0b10b6"
+    },
+    {
+      "path": "equity_daily_features/archive_year=2026/ticker_bucket=9/data_0.parquet",
+      "size_bytes": 17341036,
+      "sha256": "52f10b19818ca248e7f26391d3a9a43f336fa6a0f75b81b21857c27defb1bd44"
+    }
+  ]
+}
