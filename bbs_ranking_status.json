@@ -1,0 +1,7 @@
+{
+  "status": "failed",
+  "attempted_at": "2027-01-03T00:09:33.946347+09:00",
+  "error": "Yahooランキングが当日更新ではありません: 2027-01-02",
+  "source_url": "https://finance.yahoo.co.jp/stocks/ranking/bbs?market=all&term=daily",
+  "used_previous_day": false
+}
